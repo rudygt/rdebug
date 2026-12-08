@@ -1,0 +1,8 @@
+{
+  "N": 65536, "d_model": 192,
+  "records": [
+    {"res": 64, "layer_tex_params": 196608, "small_ms": 0.626624, "wide_ms": 1.580800, "engram_only_ms": 0.146256, "seq_ms": 0.894464, "fused_tex_ms": 0.727040, "fused_ldg_ms": 0.740352, "speedup_vs_seq": 1.230282, "speedup_vs_wide": 2.174296, "tex_vs_ldg": 1.018310, "pct_hidden": 31.342301, "diff_seq": 0.000000e+00, "diff_ldg": 0.000000e+00},
+    {"res": 128, "layer_tex_params": 786432, "small_ms": 0.626624, "wide_ms": 1.580800, "engram_only_ms": 0.139920, "seq_ms": 0.892816, "fused_tex_ms": 0.733696, "fused_ldg_ms": 0.739360, "speedup_vs_seq": 1.216875, "speedup_vs_wide": 2.154571, "tex_vs_ldg": 1.007720, "pct_hidden": 23.476273, "diff_seq": 0.000000e+00, "diff_ldg": 0.000000e+00},
+    {"res": 256, "layer_tex_params": 3145728, "small_ms": 0.626624, "wide_ms": 1.580800, "engram_only_ms": 0.140288, "seq_ms": 0.900096, "fused_tex_ms": 0.725696, "fused_ldg_ms": 0.741744, "speedup_vs_seq": 1.240321, "speedup_vs_wide": 2.178323, "tex_vs_ldg": 1.022114, "pct_hidden": 29.379553, "diff_seq": 0.000000e+00, "diff_ldg": 0.000000e+00}
+  ]
+}

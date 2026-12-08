@@ -1,0 +1,172 @@
+{
+  "records": [
+    {
+      "model": "tex_rgba_64",
+      "backend": "pytorch_fp32",
+      "batch": 2048,
+      "median_ms": 0.7556000053882599,
+      "p95_ms": 0.8204415887594223
+    },
+    {
+      "model": "tex_rgba_64",
+      "backend": "pytorch_fp32",
+      "batch": 16384,
+      "median_ms": 0.7766239941120148,
+      "p95_ms": 0.8567104130983352
+    },
+    {
+      "model": "tex_rgba_64",
+      "backend": "pytorch_fp32",
+      "batch": 65536,
+      "median_ms": 0.7751199901103973,
+      "p95_ms": 0.9226016014814377
+    },
+    {
+      "model": "tex_rgba_64",
+      "backend": "pytorch_fp32",
+      "batch": 262144,
+      "median_ms": 0.8094239830970764,
+      "p95_ms": 0.96243839263916
+    },
+    {
+      "model": "tex_multires",
+      "backend": "pytorch_fp32",
+      "batch": 2048,
+      "median_ms": 1.1495359539985657,
+      "p95_ms": 1.5042416036128994
+    },
+    {
+      "model": "tex_multires",
+      "backend": "pytorch_fp32",
+      "batch": 16384,
+      "median_ms": 1.1019680500030518,
+      "p95_ms": 1.4803295969963073
+    },
+    {
+      "model": "tex_multires",
+      "backend": "pytorch_fp32",
+      "batch": 65536,
+      "median_ms": 1.104319989681244,
+      "p95_ms": 1.3873152077198019
+    },
+    {
+      "model": "tex_multires",
+      "backend": "pytorch_fp32",
+      "batch": 262144,
+      "median_ms": 1.8615999817848206,
+      "p95_ms": 2.404606366157531
+    },
+    {
+      "model": "mlp_relu_16k",
+      "backend": "pytorch_fp32",
+      "batch": 2048,
+      "median_ms": 0.9331360161304474,
+      "p95_ms": 1.0709040343761442
+    },
+    {
+      "model": "mlp_relu_16k",
+      "backend": "pytorch_fp32",
+      "batch": 16384,
+      "median_ms": 0.8683840036392212,
+      "p95_ms": 1.0353392004966733
+    },
+    {
+      "model": "mlp_relu_16k",
+      "backend": "pytorch_fp32",
+      "batch": 65536,
+      "median_ms": 1.47188800573349,
+      "p95_ms": 1.7964048385620108
+    },
+    {
+      "model": "mlp_relu_16k",
+      "backend": "pytorch_fp32",
+      "batch": 262144,
+      "median_ms": 5.445631980895996,
+      "p95_ms": 5.519372725486756
+    },
+    {
+      "model": "mlp_relu_16k",
+      "backend": "pytorch_bf16_amp",
+      "batch": 2048,
+      "median_ms": 1.048080027103424,
+      "p95_ms": 1.1290480017662048
+    },
+    {
+      "model": "mlp_relu_16k",
+      "backend": "pytorch_bf16_amp",
+      "batch": 16384,
+      "median_ms": 1.050175964832306,
+      "p95_ms": 1.1695200324058532
+    },
+    {
+      "model": "mlp_relu_16k",
+      "backend": "pytorch_bf16_amp",
+      "batch": 65536,
+      "median_ms": 1.0345439910888672,
+      "p95_ms": 1.2450703978538509
+    },
+    {
+      "model": "mlp_relu_16k",
+      "backend": "pytorch_bf16_amp",
+      "batch": 262144,
+      "median_ms": 2.8031359910964966,
+      "p95_ms": 2.8810367703437807
+    },
+    {
+      "model": "siren_16k",
+      "backend": "pytorch_fp32",
+      "batch": 2048,
+      "median_ms": 0.9029600024223328,
+      "p95_ms": 1.1680224239826196
+    },
+    {
+      "model": "siren_16k",
+      "backend": "pytorch_fp32",
+      "batch": 16384,
+      "median_ms": 0.9189600050449371,
+      "p95_ms": 1.0084351897239685
+    },
+    {
+      "model": "siren_16k",
+      "backend": "pytorch_fp32",
+      "batch": 65536,
+      "median_ms": 1.9296480417251587,
+      "p95_ms": 1.9774287939071655
+    },
+    {
+      "model": "siren_16k",
+      "backend": "pytorch_fp32",
+      "batch": 262144,
+      "median_ms": 8.126464366912842,
+      "p95_ms": 8.175431966781616
+    },
+    {
+      "model": "siren_16k",
+      "backend": "pytorch_bf16_amp",
+      "batch": 2048,
+      "median_ms": 1.5335360169410706,
+      "p95_ms": 1.8019184172153468
+    },
+    {
+      "model": "siren_16k",
+      "backend": "pytorch_bf16_amp",
+      "batch": 16384,
+      "median_ms": 1.5023840069770813,
+      "p95_ms": 2.6161568284034717
+    },
+    {
+      "model": "siren_16k",
+      "backend": "pytorch_bf16_amp",
+      "batch": 65536,
+      "median_ms": 2.5237280130386353,
+      "p95_ms": 2.892971158027649
+    },
+    {
+      "model": "siren_16k",
+      "backend": "pytorch_bf16_amp",
+      "batch": 262144,
+      "median_ms": 4.245488166809082,
+      "p95_ms": 5.770273780822748
+    }
+  ]
+}

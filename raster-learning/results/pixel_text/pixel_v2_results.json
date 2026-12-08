@@ -1,0 +1,48 @@
+{
+  "records": [
+    {
+      "model": "PixelV2_PureTex3D",
+      "params": 2341504,
+      "train_sec": 10.344961274000525,
+      "train_mb_s": 1.4253895794718323,
+      "test_bpb": 2.8589172007894104,
+      "test_acc_pct": 43.326620385050774,
+      "utf8_valid_pct": 100.0,
+      "inf_mb_s_bs256": 15.86842455871381,
+      "sample": "therefore. /  / LEONTES: / Where not unviso. / A lood one this love I know; / That our and fore inst me a part him "
+    },
+    {
+      "model": "PixelV2_2D3D_Pure",
+      "params": 2265728,
+      "train_sec": 10.526044736998301,
+      "train_mb_s": 1.4008680723320757,
+      "test_bpb": 2.785229600192057,
+      "test_acc_pct": 44.51924756169319,
+      "utf8_valid_pct": 100.0,
+      "inf_mb_s_bs256": 15.46672044909048,
+      "sample": "therefore. /  / LUCTER: / Whose pering reat. /  / CLARET: / I shild-sent but hath his bring Mareself; / I have powe"
+    },
+    {
+      "model": "PixelV2_Hybrid",
+      "params": 2264512,
+      "train_sec": 9.56461192000279,
+      "train_mb_s": 1.541683041960337,
+      "test_bpb": 2.7073230243933275,
+      "test_acc_pct": 47.902629375457764,
+      "utf8_valid_pct": 100.0,
+      "inf_mb_s_bs256": 16.74141841139653,
+      "sample": "for put you silcabble on men. /  / BENVOLIO: / So do go still you and begales hould our foe / Do your forpose. /  /"
+    },
+    {
+      "model": "PatchEmbed_LocalAR",
+      "params": 2130368,
+      "train_sec": 8.856462649000605,
+      "train_mb_s": 1.664953671053301,
+      "test_bpb": 2.6645874510405254,
+      "test_acc_pct": 47.69083768129349,
+      "utf8_valid_pct": 100.0,
+      "inf_mb_s_bs256": 17.4391869879801,
+      "sample": "for purpose that way precipe injoin this; / Sir, I smill done of the come would, / That seriate the part him for so"
+    }
+  ]
+}

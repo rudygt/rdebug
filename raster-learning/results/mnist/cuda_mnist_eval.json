@@ -1,0 +1,26 @@
+{
+  "accuracy": [
+    {"model": "TexGlobal_C2F", "backend": "cuda_tex2d_fp32", "test_acc": 95.6400},
+    {"model": "TexGlobal_C2F", "backend": "cuda_tex2d_u16", "test_acc": 95.6400},
+    {"model": "TexPatch_C2F", "backend": "cuda_tex2d_fp32", "test_acc": 97.6300},
+    {"model": "TexPatch_C2F", "backend": "cuda_tex2d_u16", "test_acc": 97.6300}
+  ],
+  "latency": [
+    {"model": "TexGlobal_C2F", "backend": "cuda_tex2d_fp32", "batch": 1, "median_ms": 0.032416, "p95_ms": 0.050381, "imgs_per_s": 30848.962559},
+    {"model": "TexGlobal_C2F", "backend": "cuda_tex2d_fp32", "batch": 32, "median_ms": 0.035840, "p95_ms": 0.037923, "imgs_per_s": 892857.119010},
+    {"model": "TexGlobal_C2F", "backend": "cuda_tex2d_fp32", "batch": 256, "median_ms": 0.035920, "p95_ms": 0.039299, "imgs_per_s": 7126948.464262},
+    {"model": "TexGlobal_C2F", "backend": "cuda_tex2d_fp32", "batch": 4096, "median_ms": 0.117760, "p95_ms": 0.120592, "imgs_per_s": 34782607.923834},
+    {"model": "TexGlobal_C2F", "backend": "cuda_tex2d_u16", "batch": 1, "median_ms": 0.031776, "p95_ms": 0.033606, "imgs_per_s": 31470.292228},
+    {"model": "TexGlobal_C2F", "backend": "cuda_tex2d_u16", "batch": 32, "median_ms": 0.035856, "p95_ms": 0.044830, "imgs_per_s": 892458.696926},
+    {"model": "TexGlobal_C2F", "backend": "cuda_tex2d_u16", "batch": 256, "median_ms": 0.035856, "p95_ms": 0.036736, "imgs_per_s": 7139669.575405},
+    {"model": "TexGlobal_C2F", "backend": "cuda_tex2d_u16", "batch": 4096, "median_ms": 0.118672, "p95_ms": 0.121906, "imgs_per_s": 34515302.070240},
+    {"model": "TexPatch_C2F", "backend": "cuda_tex2d_fp32", "batch": 1, "median_ms": 0.016208, "p95_ms": 0.036778, "imgs_per_s": 61697.925118},
+    {"model": "TexPatch_C2F", "backend": "cuda_tex2d_fp32", "batch": 32, "median_ms": 0.029696, "p95_ms": 0.033331, "imgs_per_s": 1077586.180046},
+    {"model": "TexPatch_C2F", "backend": "cuda_tex2d_fp32", "batch": 256, "median_ms": 0.030304, "p95_ms": 0.040653, "imgs_per_s": 8447729.733531},
+    {"model": "TexPatch_C2F", "backend": "cuda_tex2d_fp32", "batch": 4096, "median_ms": 0.347136, "p95_ms": 0.367050, "imgs_per_s": 11799410.340239},
+    {"model": "TexPatch_C2F", "backend": "cuda_tex2d_u16", "batch": 1, "median_ms": 0.016432, "p95_ms": 0.040085, "imgs_per_s": 60856.863454},
+    {"model": "TexPatch_C2F", "backend": "cuda_tex2d_u16", "batch": 32, "median_ms": 0.029696, "p95_ms": 0.041370, "imgs_per_s": 1077586.180046},
+    {"model": "TexPatch_C2F", "backend": "cuda_tex2d_u16", "batch": 256, "median_ms": 0.030272, "p95_ms": 0.048778, "imgs_per_s": 8456659.748528},
+    {"model": "TexPatch_C2F", "backend": "cuda_tex2d_u16", "batch": 4096, "median_ms": 0.345920, "p95_ms": 0.365395, "imgs_per_s": 11840888.186410}
+  ]
+}

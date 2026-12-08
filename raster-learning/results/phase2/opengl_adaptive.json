@@ -1,0 +1,11 @@
+{
+  "renderer": "D3D12 (NVIDIA GeForce RTX 4070 Ti SUPER)",
+  "records": [
+    {"task": "S3", "n_verts": 2717, "n_tris": 5372, "R": 256, "gpu_pipe_ms": 0.001229, "gpix_per_s": 53.333333, "gl_psnr": 49.395441, "py_psnr": 49.394163},
+    {"task": "S3", "n_verts": 2717, "n_tris": 5372, "R": 1024, "gpu_pipe_ms": 0.007885, "gpix_per_s": 132.987013, "gl_psnr": 0.000000, "py_psnr": 49.394163},
+    {"task": "S3", "n_verts": 2717, "n_tris": 5372, "R": 2048, "gpu_pipe_ms": 0.024986, "gpix_per_s": 167.868852, "gl_psnr": 0.000000, "py_psnr": 49.394163},
+    {"task": "S4", "n_verts": 2730, "n_tris": 5398, "R": 256, "gpu_pipe_ms": 0.001229, "gpix_per_s": 53.333333, "gl_psnr": 31.948877, "py_psnr": 31.942123},
+    {"task": "S4", "n_verts": 2730, "n_tris": 5398, "R": 1024, "gpu_pipe_ms": 0.007987, "gpix_per_s": 131.282051, "gl_psnr": 0.000000, "py_psnr": 31.942123},
+    {"task": "S4", "n_verts": 2730, "n_tris": 5398, "R": 2048, "gpu_pipe_ms": 0.025190, "gpix_per_s": 166.504065, "gl_psnr": 0.000000, "py_psnr": 31.942123}
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "records": [
+    {
+      "model": "DenseFFN_Small",
+      "seed": 0,
+      "total_params": 1136000,
+      "dense_params": 1136000,
+      "tex_params": 0,
+      "train_sec": 11.80688843399912,
+      "val_bpb": 1.3668184214638135,
+      "test_bpb": 1.3820851200178847,
+      "test_acc_pct": 70.02957026163737,
+      "sample": "e rabbit in the sky was gone. Suddenly, the block still her and saw the countain. The pirate was pro"
+    },
+    {
+      "model": "DenseFFN_Small",
+      "seed": 1,
+      "total_params": 1136000,
+      "dense_params": 1136000,
+      "tex_params": 0,
+      "train_sec": 11.075108007000381,
+      "val_bpb": 1.3851212752222246,
+      "test_bpb": 1.4026791381166004,
+      "test_acc_pct": 69.67475245396297,
+      "sample": "e little bird flew playing was on the field down with the other for her mom. She sellep her big and "
+    },
+    {
+      "model": "DenseFFN_Wide",
+      "seed": 0,
+      "total_params": 1924480,
+      "dense_params": 1924480,
+      "tex_params": 0,
+      "train_sec": 13.487311927001429,
+      "val_bpb": 1.2749333258297506,
+      "test_bpb": 1.2910256321154492,
+      "test_acc_pct": 71.89114203055699,
+      "sample": "e rope of the leaves one day in front. / <|endoftext|> / Once upon a time, there was a little girl named"
+    },
+    {
+      "model": "DenseFFN_Wide",
+      "seed": 1,
+      "total_params": 1924480,
+      "dense_params": 1924480,
+      "tex_params": 0,
+      "train_sec": 13.516780383997684,
+      "val_bpb": 1.2781940051013865,
+      "test_bpb": 1.293972050355541,
+      "test_acc_pct": 71.81966324647267,
+      "sample": "in, beautiful fun! / When the animals request doesn't set and cozy in her paw. She said they continued"
+    },
+    {
+      "model": "TexFFN_Parallel_64",
+      "seed": 0,
+      "total_params": 1961696,
+      "dense_params": 1175264,
+      "tex_params": 786432,
+      "train_sec": 16.468816101998527,
+      "val_bpb": 1.3739914760157828,
+      "test_bpb": 1.391570221186945,
+      "test_acc_pct": 69.88091568152109,
+      "sample": "e rope. She said yes or big rodune and took it. She saw her mom and said, \"That is the bright and ha"
+    },
+    {
+      "model": "TexFFN_Parallel_64",
+      "seed": 1,
+      "total_params": 1961696,
+      "dense_params": 1175264,
+      "tex_params": 786432,
+      "train_sec": 16.446262034998654,
+      "val_bpb": 1.41992802916254,
+      "test_bpb": 1.4335155485909201,
+      "test_acc_pct": 68.94110997517903,
+      "sample": "at she still be couldn't heave the dresself does with the necklace. It was very sad. She said goodby"
+    },
+    {
+      "model": "TexFFN_Parallel_128",
+      "seed": 0,
+      "total_params": 4320992,
+      "dense_params": 1175264,
+      "tex_params": 3145728,
+      "train_sec": 16.449289309999585,
+      "val_bpb": 1.4271651085558592,
+      "test_bpb": 1.442832991039598,
+      "test_acc_pct": 68.81998886664708,
+      "sample": "e rabbit in the swan working in from the shiny.  / The little boy and said, \"Thank you, Dadd you bap. "
+    },
+    {
+      "model": "TexFFN_Parallel_128",
+      "seed": 1,
+      "total_params": 4320992,
+      "dense_params": 1175264,
+      "tex_params": 3145728,
+      "train_sec": 16.394826783001918,
+      "val_bpb": 1.4534360969607447,
+      "test_bpb": 1.4719303315798473,
+      "test_acc_pct": 68.18712214628856,
+      "sample": "rough, so the mussive steat and the refiel. From then on, they heard a special bear a large with a l"
+    },
+    {
+      "model": "TexFFN_NoDense_64",
+      "seed": 0,
+      "total_params": 1566688,
+      "dense_params": 780256,
+      "tex_params": 786432,
+      "train_sec": 13.298029009001766,
+      "val_bpb": 1.5915914200314194,
+      "test_bpb": 1.608773556011427,
+      "test_acc_pct": 65.75005650520325,
+      "sample": "e rain. She saw a big box in idea goodbye and said, \"Mr. Spot! The took so crading to play with her "
+    },
+    {
+      "model": "TexFFN_NoDense_64",
+      "seed": 1,
+      "total_params": 1566688,
+      "dense_params": 780256,
+      "tex_params": 786432,
+      "train_sec": 13.426386217000982,
+      "val_bpb": 1.6246287068207184,
+      "test_bpb": 1.64397709470852,
+      "test_acc_pct": 65.05262752374014,
+      "sample": "e little bird flew playing was on the field with her mom. She was scared and said, \"Let's go to the "
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="500" viewBox="0 0 980 500">
+<style>
+  text { font-family: ui-sans-serif, system-ui, -apple-system, sans-serif; fill: #1e293b; }
+  .title { font-size: 17px; font-weight: 700; }
+  .sub { font-size: 11.5px; fill: #475569; }
+  .pt { font-size: 13px; font-weight: 700; }
+  .tk { font-size: 10px; fill: #64748b; }
+  .lb { font-size: 10.5px; font-weight: 600; }
+  .vl { font-size: 10px; font-weight: 700; }
+</style>
+<rect width="980" height="500" fill="#ffffff"/>
+<text x="20" y="28" class="title">Pixel v1 → Pixel v2 Progression on TinyShakespeare (1.1 MB, Context = 192 Bytes)</text>
+<text x="20" y="46" class="sub">Fixing independent decoding (-0.89 bpb), learned RGB byte palettes (-0.12 bpb), and wider compact 3D cubes (-0.17 bpb) cuts -1.17 bpb total!</text>
+<rect x="175" y="82" width="580" height="365" fill="#f8fafc" stroke="#cbd5e1"/>
+<line x1="175.0" y1="82" x2="175.0" y2="447" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+<text x="175.0" y="462" text-anchor="middle" class="tk">0.0 bpb</text>
+<line x1="313.1" y1="82" x2="313.1" y2="447" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+<text x="313.1" y="462" text-anchor="middle" class="tk">1.0 bpb</text>
+<line x1="451.2" y1="82" x2="451.2" y2="447" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+<text x="451.2" y="462" text-anchor="middle" class="tk">2.0 bpb</text>
+<line x1="589.3" y1="82" x2="589.3" y2="447" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+<text x="589.3" y="462" text-anchor="middle" class="tk">3.0 bpb</text>
+<line x1="727.4" y1="82" x2="727.4" y2="447" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+<text x="727.4" y="462" text-anchor="middle" class="tk">4.0 bpb</text>
+<text x="167" y="106.3" text-anchor="end" class="lb">ByteLM</text>
+<rect x="175" y="89.0" width="329.4" height="26.6" fill="#ec4899" rx="3"/>
+<text x="510.4" y="106.3" class="vl" fill="#ec4899">2.385 bpb — T=192 baseline (6.5 MB/s)</text>
+<text x="167" y="146.8" text-anchor="end" class="lb">PatchEmbed_LocalAR</text>
+<rect x="175" y="129.6" width="368.0" height="26.6" fill="#10b981" rx="3"/>
+<text x="549.0" y="146.8" class="vl" fill="#10b981">2.665 bpb — T=64 discrete patch baseline (17.5 MB/s)</text>
+<text x="167" y="187.4" text-anchor="end" class="lb">PixelV2_Wide_96ch</text>
+<rect x="175" y="170.1" width="372.0" height="26.6" fill="#0284c7" rx="3"/>
+<text x="553.0" y="187.4" class="vl" fill="#0284c7">2.694 bpb — PURE tex3D (24x 6³x4), -1.17 bpb vs Pixel v1!</text>
+<text x="167" y="227.9" text-anchor="end" class="lb">PixelV2_Hybrid</text>
+<rect x="175" y="210.7" width="373.9" height="26.6" fill="#0ea5e9" rx="3"/>
+<text x="554.9" y="227.9" class="vl" fill="#0ea5e9">2.707 bpb — PatchEmbed + tex3D trigram (47.9% acc)</text>
+<text x="167" y="268.5" text-anchor="end" class="lb">PixelV2_2D3D_Pure</text>
+<rect x="175" y="251.2" width="384.6" height="26.6" fill="#38bdf8" rx="3"/>
+<text x="565.6" y="268.5" class="vl" fill="#38bdf8">2.785 bpb — Pure bigram tex2D + trigram tex3D</text>
+<text x="167" y="309.1" text-anchor="end" class="lb">PixelV2_PureTex3D</text>
+<rect x="175" y="291.8" width="394.8" height="26.6" fill="#7dd3fc" rx="3"/>
+<text x="575.8" y="309.1" class="vl" fill="#7dd3fc">2.859 bpb — Learned palette (96% cube span), 16ch</text>
+<text x="167" y="349.6" text-anchor="end" class="lb">Tex3D_RGB_LocalAR</text>
+<rect x="175" y="332.3" width="411.0" height="26.6" fill="#f59e0b" rx="3"/>
+<text x="592.0" y="349.6" class="vl" fill="#f59e0b">2.976 bpb — Fixed ASCII b/255 (0.1% cube used)</text>
+<text x="167" y="390.2" text-anchor="end" class="lb">Pixel_RGB_LocalAR</text>
+<rect x="175" y="372.9" width="411.2" height="26.6" fill="#fb923c" rx="3"/>
+<text x="592.2" y="390.2" class="vl" fill="#fb923c">2.978 bpb — Fixed RGB + Local AR (-0.89 bpb)</text>
+<text x="167" y="430.7" text-anchor="end" class="lb">Pixel_RGB_Indep</text>
+<rect x="175" y="413.4" width="533.5" height="26.6" fill="#ef4444" rx="3"/>
+<text x="714.5" y="430.7" class="vl" fill="#ef4444">3.863 bpb — Literal Pixel (independent 3-byte head)</text>
+<text x="20" y="486" class="sub">Hardware tex3D UNORM16 tokenizes raw UTF-8 triplets at 191.3 GB/s (rms=4.33e-04).</text>
+</svg>

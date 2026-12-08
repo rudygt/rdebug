@@ -1,0 +1,664 @@
+{
+  "train": [
+    {
+      "model": "CompactCNN",
+      "seed": 0,
+      "params": 31930,
+      "fp32_bytes": 127720,
+      "train_sec": 5.973080640000262,
+      "train_acc": 98.211669921875,
+      "test_acc": 98.15999865531921,
+      "test_loss": 0.05872141197323799
+    },
+    {
+      "model": "CompactCNN",
+      "seed": 1,
+      "params": 31930,
+      "fp32_bytes": 127720,
+      "train_sec": 5.317401525000605,
+      "train_acc": 98.40333461761475,
+      "test_acc": 98.1499969959259,
+      "test_loss": 0.05783853679895401
+    },
+    {
+      "model": "CompactCNN",
+      "seed": 2,
+      "params": 31930,
+      "fp32_bytes": 127720,
+      "train_sec": 5.3626510110007075,
+      "train_acc": 98.01000356674194,
+      "test_acc": 97.9099988937378,
+      "test_loss": 0.068295918405056
+    },
+    {
+      "model": "CompactMLP",
+      "seed": 0,
+      "params": 34990,
+      "fp32_bytes": 139960,
+      "train_sec": 2.381249371999729,
+      "train_acc": 99.58000183105469,
+      "test_acc": 97.65999913215637,
+      "test_loss": 0.08603804558515549
+    },
+    {
+      "model": "CompactMLP",
+      "seed": 1,
+      "params": 34990,
+      "fp32_bytes": 139960,
+      "train_sec": 2.382148401997256,
+      "train_acc": 99.37333464622498,
+      "test_acc": 97.32999801635742,
+      "test_loss": 0.09593242406845093
+    },
+    {
+      "model": "CompactMLP",
+      "seed": 2,
+      "params": 34990,
+      "fp32_bytes": 139960,
+      "train_sec": 2.3657271880001645,
+      "train_acc": 99.4616687297821,
+      "test_acc": 97.4399983882904,
+      "test_loss": 0.09300949424505234
+    },
+    {
+      "model": "StandardMLP_109K",
+      "seed": 0,
+      "params": 109386,
+      "fp32_bytes": 437544,
+      "train_sec": 2.7191210009987117,
+      "train_acc": 99.99833703041077,
+      "test_acc": 98.33999872207642,
+      "test_loss": 0.07548652589321136
+    },
+    {
+      "model": "StandardMLP_109K",
+      "seed": 1,
+      "params": 109386,
+      "fp32_bytes": 437544,
+      "train_sec": 2.709037016997172,
+      "train_acc": 99.99833703041077,
+      "test_acc": 98.35999608039856,
+      "test_loss": 0.07129327207803726
+    },
+    {
+      "model": "StandardMLP_109K",
+      "seed": 2,
+      "params": 109386,
+      "fp32_bytes": 437544,
+      "train_sec": 2.6800278930022614,
+      "train_acc": 99.99499917030334,
+      "test_acc": 98.2699990272522,
+      "test_loss": 0.06926044076681137
+    },
+    {
+      "model": "TexGlobal_Naive",
+      "seed": 0,
+      "params": 32378,
+      "fp32_bytes": 129512,
+      "train_sec": 4.538056911002059,
+      "train_acc": 95.17000317573547,
+      "test_acc": 94.16999816894531,
+      "test_loss": 0.19733095169067383
+    },
+    {
+      "model": "TexGlobal_Naive",
+      "seed": 1,
+      "params": 32378,
+      "fp32_bytes": 129512,
+      "train_sec": 4.528586099000677,
+      "train_acc": 94.90000009536743,
+      "test_acc": 94.22000050544739,
+      "test_loss": 0.20039069652557373
+    },
+    {
+      "model": "TexGlobal_Naive",
+      "seed": 2,
+      "params": 32378,
+      "fp32_bytes": 129512,
+      "train_sec": 4.528658052000537,
+      "train_acc": 95.1033353805542,
+      "test_acc": 94.13999915122986,
+      "test_loss": 0.19421985745429993
+    },
+    {
+      "model": "TexGlobal_C2F",
+      "seed": 0,
+      "params": 32378,
+      "fp32_bytes": 129512,
+      "train_sec": 4.581421865001175,
+      "train_acc": 97.10833430290222,
+      "test_acc": 95.63999772071838,
+      "test_loss": 0.15109451115131378
+    },
+    {
+      "model": "TexGlobal_C2F",
+      "seed": 1,
+      "params": 32378,
+      "fp32_bytes": 129512,
+      "train_sec": 4.710564140001225,
+      "train_acc": 97.21500277519226,
+      "test_acc": 95.76999545097351,
+      "test_loss": 0.14494280517101288
+    },
+    {
+      "model": "TexGlobal_C2F",
+      "seed": 2,
+      "params": 32378,
+      "fp32_bytes": 129512,
+      "train_sec": 4.539903991000756,
+      "train_acc": 96.81500196456909,
+      "test_acc": 95.6499993801117,
+      "test_loss": 0.14963679015636444
+    },
+    {
+      "model": "TexPatch_C2F",
+      "seed": 0,
+      "params": 29610,
+      "fp32_bytes": 118440,
+      "train_sec": 4.660115882001264,
+      "train_acc": 99.74666833877563,
+      "test_acc": 97.63000011444092,
+      "test_loss": 0.07610822468996048
+    },
+    {
+      "model": "TexPatch_C2F",
+      "seed": 1,
+      "params": 29610,
+      "fp32_bytes": 118440,
+      "train_sec": 4.537237420998281,
+      "train_acc": 99.74333643913269,
+      "test_acc": 97.39999771118164,
+      "test_loss": 0.08308012783527374
+    },
+    {
+      "model": "TexPatch_C2F",
+      "seed": 2,
+      "params": 29610,
+      "fp32_bytes": 118440,
+      "train_sec": 4.591464172997803,
+      "train_acc": 99.83500242233276,
+      "test_acc": 97.59999513626099,
+      "test_loss": 0.07743506878614426
+    },
+    {
+      "model": "TexInputGlimpse",
+      "seed": 0,
+      "params": 33582,
+      "fp32_bytes": 134328,
+      "train_sec": 4.378051334999327,
+      "train_acc": 99.97667074203491,
+      "test_acc": 98.36999773979187,
+      "test_loss": 0.05919920653104782
+    },
+    {
+      "model": "TexInputGlimpse",
+      "seed": 1,
+      "params": 33582,
+      "fp32_bytes": 134328,
+      "train_sec": 4.170216614998935,
+      "train_acc": 99.96333718299866,
+      "test_acc": 98.39999675750732,
+      "test_loss": 0.05740479752421379
+    },
+    {
+      "model": "TexInputGlimpse",
+      "seed": 2,
+      "params": 33582,
+      "fp32_bytes": 134328,
+      "train_sec": 4.203588985998067,
+      "train_acc": 99.97833371162415,
+      "test_acc": 98.4499990940094,
+      "test_loss": 0.05862341448664665
+    }
+  ],
+  "latency": [
+    {
+      "model": "CompactCNN",
+      "backend": "pytorch_fp32",
+      "batch": 1,
+      "median_ms": 0.24966400116682053,
+      "p95_ms": 0.38240961134433743,
+      "imgs_per_s": 4005.383216348519
+    },
+    {
+      "model": "CompactCNN",
+      "backend": "pytorch_fp32",
+      "batch": 32,
+      "median_ms": 0.25302399694919586,
+      "p95_ms": 0.363409611582756,
+      "imgs_per_s": 126470.21778896808
+    },
+    {
+      "model": "CompactCNN",
+      "backend": "pytorch_fp32",
+      "batch": 256,
+      "median_ms": 0.3314879983663559,
+      "p95_ms": 0.3685504049062729,
+      "imgs_per_s": 772275.3199561463
+    },
+    {
+      "model": "CompactCNN",
+      "backend": "pytorch_fp32",
+      "batch": 4096,
+      "median_ms": 7.2396159172058105,
+      "p95_ms": 7.292979407310486,
+      "imgs_per_s": 565775.870825601
+    },
+    {
+      "model": "CompactCNN",
+      "backend": "pytorch_fp16",
+      "batch": 1,
+      "median_ms": 0.3535519987344742,
+      "p95_ms": 0.40810880362987517,
+      "imgs_per_s": 2828.4382596604223
+    },
+    {
+      "model": "CompactCNN",
+      "backend": "pytorch_fp16",
+      "batch": 32,
+      "median_ms": 0.2757759988307953,
+      "p95_ms": 0.39170241355895996,
+      "imgs_per_s": 116036.20378738569
+    },
+    {
+      "model": "CompactCNN",
+      "backend": "pytorch_fp16",
+      "batch": 256,
+      "median_ms": 0.2868320047855377,
+      "p95_ms": 0.3551968067884445,
+      "imgs_per_s": 892508.4918309915
+    },
+    {
+      "model": "CompactCNN",
+      "backend": "pytorch_fp16",
+      "batch": 4096,
+      "median_ms": 4.2162559032440186,
+      "p95_ms": 4.254771399497986,
+      "imgs_per_s": 971478.0350140765
+    },
+    {
+      "model": "CompactMLP",
+      "backend": "pytorch_fp32",
+      "batch": 1,
+      "median_ms": 0.07353600114583969,
+      "p95_ms": 0.11262399926781654,
+      "imgs_per_s": 13598.78133727666
+    },
+    {
+      "model": "CompactMLP",
+      "backend": "pytorch_fp32",
+      "batch": 32,
+      "median_ms": 0.08391999825835228,
+      "p95_ms": 0.10529120303690433,
+      "imgs_per_s": 381315.5465218941
+    },
+    {
+      "model": "CompactMLP",
+      "backend": "pytorch_fp32",
+      "batch": 256,
+      "median_ms": 0.08755199983716011,
+      "p95_ms": 0.10435679741203785,
+      "imgs_per_s": 2923976.6136255027
+    },
+    {
+      "model": "CompactMLP",
+      "backend": "pytorch_fp32",
+      "batch": 4096,
+      "median_ms": 0.09604800119996071,
+      "p95_ms": 0.11978560276329517,
+      "imgs_per_s": 42645343.46188638
+    },
+    {
+      "model": "CompactMLP",
+      "backend": "pytorch_fp16",
+      "batch": 1,
+      "median_ms": 0.06699199974536896,
+      "p95_ms": 0.09828000180423259,
+      "imgs_per_s": 14927.155537988372
+    },
+    {
+      "model": "CompactMLP",
+      "backend": "pytorch_fp16",
+      "batch": 32,
+      "median_ms": 0.06720000132918358,
+      "p95_ms": 0.11982560232281685,
+      "imgs_per_s": 476190.46677165845
+    },
+    {
+      "model": "CompactMLP",
+      "backend": "pytorch_fp16",
+      "batch": 256,
+      "median_ms": 0.07659200206398964,
+      "p95_ms": 0.10931839831173415,
+      "imgs_per_s": 3342385.5376717
+    },
+    {
+      "model": "CompactMLP",
+      "backend": "pytorch_fp16",
+      "batch": 4096,
+      "median_ms": 0.05734400078654289,
+      "p95_ms": 0.10589120090007782,
+      "imgs_per_s": 71428570.44884147
+    },
+    {
+      "model": "StandardMLP_109K",
+      "backend": "pytorch_fp32",
+      "batch": 1,
+      "median_ms": 0.1310879960656166,
+      "p95_ms": 0.18666399866342545,
+      "imgs_per_s": 7628.463551303707
+    },
+    {
+      "model": "StandardMLP_109K",
+      "backend": "pytorch_fp32",
+      "batch": 32,
+      "median_ms": 0.13363199681043625,
+      "p95_ms": 0.17552160099148748,
+      "imgs_per_s": 239463.60724814745
+    },
+    {
+      "model": "StandardMLP_109K",
+      "backend": "pytorch_fp32",
+      "batch": 256,
+      "median_ms": 0.12441599741578102,
+      "p95_ms": 0.17171999812126149,
+      "imgs_per_s": 2057613.2114625378
+    },
+    {
+      "model": "StandardMLP_109K",
+      "backend": "pytorch_fp32",
+      "batch": 4096,
+      "median_ms": 0.13566400110721588,
+      "p95_ms": 0.15372640416026112,
+      "imgs_per_s": 30192239.404489573
+    },
+    {
+      "model": "StandardMLP_109K",
+      "backend": "pytorch_fp16",
+      "batch": 1,
+      "median_ms": 0.09468800202012062,
+      "p95_ms": 0.12289919704198837,
+      "imgs_per_s": 10561.00011263841
+    },
+    {
+      "model": "StandardMLP_109K",
+      "backend": "pytorch_fp16",
+      "batch": 32,
+      "median_ms": 0.09516800194978714,
+      "p95_ms": 0.11412480100989339,
+      "imgs_per_s": 336247.47125492815
+    },
+    {
+      "model": "StandardMLP_109K",
+      "backend": "pytorch_fp16",
+      "batch": 256,
+      "median_ms": 0.05894399993121624,
+      "p95_ms": 0.1312367998063564,
+      "imgs_per_s": 4343105.325372135
+    },
+    {
+      "model": "StandardMLP_109K",
+      "backend": "pytorch_fp16",
+      "batch": 4096,
+      "median_ms": 0.07201600074768066,
+      "p95_ms": 0.12830720543861387,
+      "imgs_per_s": 56876249.13178638
+    },
+    {
+      "model": "TexGlobal_Naive",
+      "backend": "pytorch_fp32",
+      "batch": 1,
+      "median_ms": 0.1637759953737259,
+      "p95_ms": 0.24126400053501126,
+      "imgs_per_s": 6105.900914954397
+    },
+    {
+      "model": "TexGlobal_Naive",
+      "backend": "pytorch_fp32",
+      "batch": 32,
+      "median_ms": 0.21646400541067123,
+      "p95_ms": 0.2934496074914932,
+      "imgs_per_s": 147830.5824531438
+    },
+    {
+      "model": "TexGlobal_Naive",
+      "backend": "pytorch_fp32",
+      "batch": 256,
+      "median_ms": 0.1889440044760704,
+      "p95_ms": 0.2915583923459053,
+      "imgs_per_s": 1354898.773897968
+    },
+    {
+      "model": "TexGlobal_Naive",
+      "backend": "pytorch_fp32",
+      "batch": 4096,
+      "median_ms": 0.16281600296497345,
+      "p95_ms": 0.24313439577817916,
+      "imgs_per_s": 25157232.246274777
+    },
+    {
+      "model": "TexGlobal_Naive",
+      "backend": "pytorch_fp16",
+      "batch": 1,
+      "median_ms": 0.10598399862647057,
+      "p95_ms": 0.2009984016418457,
+      "imgs_per_s": 9435.386595710495
+    },
+    {
+      "model": "TexGlobal_Naive",
+      "backend": "pytorch_fp16",
+      "batch": 32,
+      "median_ms": 0.18783999979496002,
+      "p95_ms": 0.21884000375866883,
+      "imgs_per_s": 170357.75146364007
+    },
+    {
+      "model": "TexGlobal_Naive",
+      "backend": "pytorch_fp16",
+      "batch": 256,
+      "median_ms": 0.18980800360441208,
+      "p95_ms": 0.21432320475578306,
+      "imgs_per_s": 1348731.323962196
+    },
+    {
+      "model": "TexGlobal_Naive",
+      "backend": "pytorch_fp16",
+      "batch": 4096,
+      "median_ms": 0.16328000277280807,
+      "p95_ms": 0.2022048011422157,
+      "imgs_per_s": 25085741.857190423
+    },
+    {
+      "model": "TexGlobal_C2F",
+      "backend": "pytorch_fp32",
+      "batch": 1,
+      "median_ms": 0.16131199896335602,
+      "p95_ms": 0.18354879543185232,
+      "imgs_per_s": 6199.166871815668
+    },
+    {
+      "model": "TexGlobal_C2F",
+      "backend": "pytorch_fp32",
+      "batch": 32,
+      "median_ms": 0.19995199888944626,
+      "p95_ms": 0.23791199401021004,
+      "imgs_per_s": 160038.410107082
+    },
+    {
+      "model": "TexGlobal_C2F",
+      "backend": "pytorch_fp32",
+      "batch": 256,
+      "median_ms": 0.230335995554924,
+      "p95_ms": 0.2663936004042625,
+      "imgs_per_s": 1111419.8602925541
+    },
+    {
+      "model": "TexGlobal_C2F",
+      "backend": "pytorch_fp32",
+      "batch": 4096,
+      "median_ms": 0.1709119975566864,
+      "p95_ms": 0.21218399703502652,
+      "imgs_per_s": 23965549.865166597
+    },
+    {
+      "model": "TexGlobal_C2F",
+      "backend": "pytorch_fp16",
+      "batch": 1,
+      "median_ms": 0.17324800044298172,
+      "p95_ms": 0.2019344016909599,
+      "imgs_per_s": 5772.072390117504
+    },
+    {
+      "model": "TexGlobal_C2F",
+      "backend": "pytorch_fp16",
+      "batch": 32,
+      "median_ms": 0.18756800144910812,
+      "p95_ms": 0.23074399679899216,
+      "imgs_per_s": 170604.79267665703
+    },
+    {
+      "model": "TexGlobal_C2F",
+      "backend": "pytorch_fp16",
+      "batch": 256,
+      "median_ms": 0.171424001455307,
+      "p95_ms": 0.2258048020303249,
+      "imgs_per_s": 1493373.1439394928
+    },
+    {
+      "model": "TexGlobal_C2F",
+      "backend": "pytorch_fp16",
+      "batch": 4096,
+      "median_ms": 0.17987199872732162,
+      "p95_ms": 0.21913599967956543,
+      "imgs_per_s": 22771748.960266814
+    },
+    {
+      "model": "TexPatch_C2F",
+      "backend": "pytorch_fp32",
+      "batch": 1,
+      "median_ms": 0.2407200038433075,
+      "p95_ms": 0.2931087866425514,
+      "imgs_per_s": 4154.20398817762
+    },
+    {
+      "model": "TexPatch_C2F",
+      "backend": "pytorch_fp32",
+      "batch": 32,
+      "median_ms": 0.2452479973435402,
+      "p95_ms": 0.28512481003999707,
+      "imgs_per_s": 130480.16842793957
+    },
+    {
+      "model": "TexPatch_C2F",
+      "backend": "pytorch_fp32",
+      "batch": 256,
+      "median_ms": 0.26865600049495697,
+      "p95_ms": 0.30007359087467195,
+      "imgs_per_s": 952891.4281771475
+    },
+    {
+      "model": "TexPatch_C2F",
+      "backend": "pytorch_fp32",
+      "batch": 4096,
+      "median_ms": 0.23556799441576004,
+      "p95_ms": 0.2732975900173187,
+      "imgs_per_s": 17387761.058791645
+    },
+    {
+      "model": "TexPatch_C2F",
+      "backend": "pytorch_fp16",
+      "batch": 1,
+      "median_ms": 0.22624000161886215,
+      "p95_ms": 0.28195839822292323,
+      "imgs_per_s": 4420.084834001467
+    },
+    {
+      "model": "TexPatch_C2F",
+      "backend": "pytorch_fp16",
+      "batch": 32,
+      "median_ms": 0.25308799743652344,
+      "p95_ms": 0.30184479653835294,
+      "imgs_per_s": 126438.2362029075
+    },
+    {
+      "model": "TexPatch_C2F",
+      "backend": "pytorch_fp16",
+      "batch": 256,
+      "median_ms": 0.19651199877262115,
+      "p95_ms": 0.27741280347108843,
+      "imgs_per_s": 1302719.434940005
+    },
+    {
+      "model": "TexPatch_C2F",
+      "backend": "pytorch_fp16",
+      "batch": 4096,
+      "median_ms": 0.16303999722003937,
+      "p95_ms": 0.22461119443178174,
+      "imgs_per_s": 25122669.711972725
+    },
+    {
+      "model": "TexInputGlimpse",
+      "backend": "pytorch_fp32",
+      "batch": 1,
+      "median_ms": 0.29582399129867554,
+      "p95_ms": 0.31996798962354656,
+      "imgs_per_s": 3380.3884384426437
+    },
+    {
+      "model": "TexInputGlimpse",
+      "backend": "pytorch_fp32",
+      "batch": 32,
+      "median_ms": 0.3288159966468811,
+      "p95_ms": 0.3739760145545006,
+      "imgs_per_s": 97318.86625444543
+    },
+    {
+      "model": "TexInputGlimpse",
+      "backend": "pytorch_fp32",
+      "batch": 256,
+      "median_ms": 0.2706560045480728,
+      "p95_ms": 0.30549919307231904,
+      "imgs_per_s": 945850.0668679246
+    },
+    {
+      "model": "TexInputGlimpse",
+      "backend": "pytorch_fp32",
+      "batch": 4096,
+      "median_ms": 0.2160639986395836,
+      "p95_ms": 0.24423679485917088,
+      "imgs_per_s": 18957346.090926226
+    },
+    {
+      "model": "TexInputGlimpse",
+      "backend": "pytorch_fp16",
+      "batch": 1,
+      "median_ms": 0.27084800601005554,
+      "p95_ms": 0.3009600013494491,
+      "imgs_per_s": 3692.10766854556
+    },
+    {
+      "model": "TexInputGlimpse",
+      "backend": "pytorch_fp16",
+      "batch": 32,
+      "median_ms": 0.2593279927968979,
+      "p95_ms": 0.3062000036239623,
+      "imgs_per_s": 123395.85732675591
+    },
+    {
+      "model": "TexInputGlimpse",
+      "backend": "pytorch_fp16",
+      "batch": 256,
+      "median_ms": 0.2704000025987625,
+      "p95_ms": 0.3213792100548744,
+      "imgs_per_s": 946745.5530311876
+    },
+    {
+      "model": "TexInputGlimpse",
+      "backend": "pytorch_fp16",
+      "batch": 4096,
+      "median_ms": 0.23836799710988998,
+      "p95_ms": 0.2717504128813743,
+      "imgs_per_s": 17183514.774056282
+    }
+  ]
+}

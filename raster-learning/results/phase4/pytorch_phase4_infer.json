@@ -1,0 +1,328 @@
+{
+  "records": [
+    {
+      "D": 16,
+      "K": 0,
+      "model": "mlp_triton_fused_fp16",
+      "queries": 65536,
+      "median_ms": 0.05830400064587593,
+      "p95_ms": 0.07659520134329795,
+      "gqueries_per_s": 1.1240395045624645
+    },
+    {
+      "D": 16,
+      "K": 0,
+      "model": "lowrank16_triton_fused_fp16",
+      "queries": 65536,
+      "median_ms": 0.06844799965620041,
+      "p95_ms": 0.08017919734120368,
+      "gqueries_per_s": 0.9574567603023207
+    },
+    {
+      "D": 16,
+      "K": 0,
+      "model": "mlp_gelu_pytorch_fp16",
+      "queries": 65536,
+      "median_ms": 0.13926400244235992,
+      "p95_ms": 0.15701439827680586,
+      "gqueries_per_s": 0.47058822704111736
+    },
+    {
+      "D": 16,
+      "K": 4,
+      "model": "cublas_fp16_proj_only",
+      "queries": 65536,
+      "median_ms": 0.026623999699950218,
+      "p95_ms": 0.04560319893062114,
+      "gqueries_per_s": 2.461538489279751
+    },
+    {
+      "D": 16,
+      "K": 8,
+      "model": "cublas_fp16_proj_only",
+      "queries": 65536,
+      "median_ms": 0.02739199995994568,
+      "p95_ms": 0.043555199354887005,
+      "gqueries_per_s": 2.392523367984481
+    },
+    {
+      "D": 16,
+      "K": 16,
+      "model": "cublas_fp16_proj_only",
+      "queries": 65536,
+      "median_ms": 0.027648000046610832,
+      "p95_ms": 0.04025279879570007,
+      "gqueries_per_s": 2.370370366374243
+    },
+    {
+      "D": 16,
+      "K": 0,
+      "model": "mlp_triton_fused_fp16",
+      "queries": 1048576,
+      "median_ms": 0.6563839912414551,
+      "p95_ms": 0.6768799841403961,
+      "gqueries_per_s": 1.5975039214725069
+    },
+    {
+      "D": 16,
+      "K": 0,
+      "model": "lowrank16_triton_fused_fp16",
+      "queries": 1048576,
+      "median_ms": 0.6717439889907837,
+      "p95_ms": 0.7026271879673004,
+      "gqueries_per_s": 1.5609756353389364
+    },
+    {
+      "D": 16,
+      "K": 0,
+      "model": "mlp_gelu_pytorch_fp16",
+      "queries": 1048576,
+      "median_ms": 3.6309120655059814,
+      "p95_ms": 4.1568256378173825,
+      "gqueries_per_s": 0.28879135079077634
+    },
+    {
+      "D": 16,
+      "K": 4,
+      "model": "cublas_fp16_proj_only",
+      "queries": 1048576,
+      "median_ms": 0.11980800330638885,
+      "p95_ms": 0.1270495980978012,
+      "gqueries_per_s": 8.752136510600572
+    },
+    {
+      "D": 16,
+      "K": 8,
+      "model": "cublas_fp16_proj_only",
+      "queries": 1048576,
+      "median_ms": 0.13731199502944946,
+      "p95_ms": 0.15267519801855087,
+      "gqueries_per_s": 7.636448656762365
+    },
+    {
+      "D": 16,
+      "K": 16,
+      "model": "cublas_fp16_proj_only",
+      "queries": 1048576,
+      "median_ms": 0.18799999356269836,
+      "p95_ms": 0.21667839884757992,
+      "gqueries_per_s": 5.577532105873705
+    },
+    {
+      "D": 64,
+      "K": 0,
+      "model": "mlp_triton_fused_fp16",
+      "queries": 65536,
+      "median_ms": 0.05484800040721893,
+      "p95_ms": 0.07706240192055701,
+      "gqueries_per_s": 1.1948658020972145
+    },
+    {
+      "D": 64,
+      "K": 0,
+      "model": "lowrank16_triton_fused_fp16",
+      "queries": 65536,
+      "median_ms": 0.06169600039720535,
+      "p95_ms": 0.07598080113530158,
+      "gqueries_per_s": 1.0622406570615976
+    },
+    {
+      "D": 64,
+      "K": 0,
+      "model": "mlp_gelu_pytorch_fp16",
+      "queries": 65536,
+      "median_ms": 0.16896000504493713,
+      "p95_ms": 0.18013759702444077,
+      "gqueries_per_s": 0.3878787762972062
+    },
+    {
+      "D": 64,
+      "K": 4,
+      "model": "cublas_fp16_proj_only",
+      "queries": 65536,
+      "median_ms": 0.020479999482631683,
+      "p95_ms": 0.03850240074098107,
+      "gqueries_per_s": 3.200000080838801
+    },
+    {
+      "D": 64,
+      "K": 8,
+      "model": "cublas_fp16_proj_only",
+      "queries": 65536,
+      "median_ms": 0.01945599913597107,
+      "p95_ms": 0.03841600120067596,
+      "gqueries_per_s": 3.3684212022210818
+    },
+    {
+      "D": 64,
+      "K": 16,
+      "model": "cublas_fp16_proj_only",
+      "queries": 65536,
+      "median_ms": 0.023360000923275948,
+      "p95_ms": 0.04710400104522705,
+      "gqueries_per_s": 2.805479341171593
+    },
+    {
+      "D": 64,
+      "K": 0,
+      "model": "mlp_triton_fused_fp16",
+      "queries": 1048576,
+      "median_ms": 0.7760319709777832,
+      "p95_ms": 0.7941120147705077,
+      "gqueries_per_s": 1.3512020628207073
+    },
+    {
+      "D": 64,
+      "K": 0,
+      "model": "lowrank16_triton_fused_fp16",
+      "queries": 1048576,
+      "median_ms": 0.707423985004425,
+      "p95_ms": 0.7325280010700226,
+      "gqueries_per_s": 1.4822454740397883
+    },
+    {
+      "D": 64,
+      "K": 0,
+      "model": "mlp_gelu_pytorch_fp16",
+      "queries": 1048576,
+      "median_ms": 3.7711360454559326,
+      "p95_ms": 3.8160160064697264,
+      "gqueries_per_s": 0.2780530819787029
+    },
+    {
+      "D": 64,
+      "K": 4,
+      "model": "cublas_fp16_proj_only",
+      "queries": 1048576,
+      "median_ms": 0.27321600914001465,
+      "p95_ms": 0.29136320650577546,
+      "gqueries_per_s": 3.8379010194188057
+    },
+    {
+      "D": 64,
+      "K": 8,
+      "model": "cublas_fp16_proj_only",
+      "queries": 1048576,
+      "median_ms": 0.3031040132045746,
+      "p95_ms": 0.3190784066915512,
+      "gqueries_per_s": 3.45945930874984
+    },
+    {
+      "D": 64,
+      "K": 16,
+      "model": "cublas_fp16_proj_only",
+      "queries": 1048576,
+      "median_ms": 0.3530240058898926,
+      "p95_ms": 0.3699520111083984,
+      "gqueries_per_s": 2.9702682608135396
+    },
+    {
+      "D": 128,
+      "K": 0,
+      "model": "mlp_triton_fused_fp16",
+      "queries": 65536,
+      "median_ms": 0.08495999872684479,
+      "p95_ms": 0.1033087983727455,
+      "gqueries_per_s": 0.7713747761544234
+    },
+    {
+      "D": 128,
+      "K": 0,
+      "model": "lowrank16_triton_fused_fp16",
+      "queries": 65536,
+      "median_ms": 0.07577600330114365,
+      "p95_ms": 0.08898560032248497,
+      "gqueries_per_s": 0.86486482718746
+    },
+    {
+      "D": 128,
+      "K": 0,
+      "model": "mlp_gelu_pytorch_fp16",
+      "queries": 65536,
+      "median_ms": 0.18432000279426575,
+      "p95_ms": 0.19003520160913467,
+      "gqueries_per_s": 0.3555555501653825
+    },
+    {
+      "D": 128,
+      "K": 4,
+      "model": "cublas_fp16_proj_only",
+      "queries": 65536,
+      "median_ms": 0.03481600061058998,
+      "p95_ms": 0.04496639966964722,
+      "gqueries_per_s": 1.8823529081644694
+    },
+    {
+      "D": 128,
+      "K": 8,
+      "model": "cublas_fp16_proj_only",
+      "queries": 65536,
+      "median_ms": 0.03478400036692619,
+      "p95_ms": 0.049929599091410634,
+      "gqueries_per_s": 1.8840846167398806
+    },
+    {
+      "D": 128,
+      "K": 16,
+      "model": "cublas_fp16_proj_only",
+      "queries": 65536,
+      "median_ms": 0.035840000957250595,
+      "p95_ms": 0.052396799251437184,
+      "gqueries_per_s": 1.8285713797321137
+    },
+    {
+      "D": 128,
+      "K": 0,
+      "model": "mlp_triton_fused_fp16",
+      "queries": 1048576,
+      "median_ms": 0.9472000002861023,
+      "p95_ms": 0.9738687872886658,
+      "gqueries_per_s": 1.107027026692649
+    },
+    {
+      "D": 128,
+      "K": 0,
+      "model": "lowrank16_triton_fused_fp16",
+      "queries": 1048576,
+      "median_ms": 0.7699840068817139,
+      "p95_ms": 0.7918592095375061,
+      "gqueries_per_s": 1.361815298276817
+    },
+    {
+      "D": 128,
+      "K": 0,
+      "model": "mlp_gelu_pytorch_fp16",
+      "queries": 1048576,
+      "median_ms": 3.9925119876861572,
+      "p95_ms": 4.045027160644532,
+      "gqueries_per_s": 0.2626356547542134
+    },
+    {
+      "D": 128,
+      "K": 4,
+      "model": "cublas_fp16_proj_only",
+      "queries": 1048576,
+      "median_ms": 0.4864000082015991,
+      "p95_ms": 0.5051168084144593,
+      "gqueries_per_s": 2.1557894373336333
+    },
+    {
+      "D": 128,
+      "K": 8,
+      "model": "cublas_fp16_proj_only",
+      "queries": 1048576,
+      "median_ms": 0.5140479803085327,
+      "p95_ms": 0.5234943926334381,
+      "gqueries_per_s": 2.039840715589705
+    },
+    {
+      "D": 128,
+      "K": 16,
+      "model": "cublas_fp16_proj_only",
+      "queries": 1048576,
+      "median_ms": 0.5660160183906555,
+      "p95_ms": 0.5850111842155457,
+      "gqueries_per_s": 1.8525553446020833
+    }
+  ]
+}

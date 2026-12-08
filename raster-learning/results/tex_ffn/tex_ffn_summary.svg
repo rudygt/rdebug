@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560">
+<style>
+      .bg { fill: #0d1117; }
+      .card { fill: #161b22; stroke: #30363d; stroke-width: 1.2; rx: 10; }
+      .title { font: 700 20px 'Segoe UI', system-ui, sans-serif; fill: #f0f6fc; }
+      .sub { font: 400 12.5px 'Segoe UI', system-ui, sans-serif; fill: #8b949e; }
+      .ptitle { font: 700 15px 'Segoe UI', system-ui, sans-serif; fill: #e6edf3; }
+      .ax { font: 500 11.5px 'Segoe UI', system-ui, sans-serif; fill: #8b949e; }
+      .lbl { font: 600 11.5px 'Segoe UI', system-ui, sans-serif; fill: #e6edf3; }
+      .val { font: 700 11.5px 'Consolas', monospace; fill: #f0f6fc; }
+      .note { font: 500 11px 'Segoe UI', system-ui, sans-serif; fill: #c9d1d9; }
+      .grid { stroke: #21262d; stroke-width: 1; stroke-dasharray: 3,3; }
+    </style>
+<rect class="bg" x="0" y="0" width="1280" height="560"/>
+<text class="title" x="28" y="34">Trick #1: Parallel Texture Memory + Intra-SM Fused HMMA || TEX Transformer FFN</text>
+<text class="sub" x="28" y="54">Left: TinyStories (19.4 MB) Held-Out Test BPB (4-layer causal byte Transformer, 2 seeds, UNORM16 verified)  |  Right: Real RTX 4070 Ti SUPER (sm_89) FFN Latency (N = 65,536 tokens)</text>
+<rect class="card" x="24" y="72" width="608" height="466"/>
+<text class="ptitle" x="42" y="98">A. Language Modeling Quality (Lower BPB is Better)</text>
+<text class="sub" x="42" y="116">d_model=192, 4 layers, 2,000 steps (24.6M bytes) — TexEngram beats 3× Wide DenseFFN</text>
+<line class="grid" x1="259.6" y1="138" x2="259.6" y2="484"/>
+<text class="ax" x="259.6" y="500" text-anchor="middle">1.15</text>
+<line class="grid" x1="307.3" y1="138" x2="307.3" y2="484"/>
+<text class="ax" x="307.3" y="500" text-anchor="middle">1.20</text>
+<line class="grid" x1="354.9" y1="138" x2="354.9" y2="484"/>
+<text class="ax" x="354.9" y="500" text-anchor="middle">1.25</text>
+<line class="grid" x1="402.6" y1="138" x2="402.6" y2="484"/>
+<text class="ax" x="402.6" y="500" text-anchor="middle">1.30</text>
+<line class="grid" x1="450.2" y1="138" x2="450.2" y2="484"/>
+<text class="ax" x="450.2" y="500" text-anchor="middle">1.35</text>
+<line class="grid" x1="497.9" y1="138" x2="497.9" y2="484"/>
+<text class="ax" x="497.9" y="500" text-anchor="middle">1.40</text>
+<text class="ax" x="374.0" y="517" text-anchor="middle">Held-Out Test Bits-Per-Byte (BPB)  ← better</text>
+<line x1="391.7" y1="134" x2="391.7" y2="486" stroke="#f0883e" stroke-width="1.4" stroke-dasharray="5,4"/>
+<text class="lbl" x="202" y="158.625" text-anchor="end">DenseFFN Small (256)</text>
+<text class="sub" x="202" y="171.625" text-anchor="end">1.14M dense</text>
+<rect x="212" y="147.6" width="275.2" height="24" rx="4" fill="#6e7681" fill-opacity="0.88"/>
+<line x1="472.6" y1="159.6" x2="501.8" y2="159.6" stroke="#ffffff" stroke-width="1.8"/>
+<text class="val" x="494.2" y="163.6">1.3887</text>
+<text class="lbl" x="202" y="201.875" text-anchor="end">DenseFFN Iso-Dense (352)</text>
+<text class="sub" x="202" y="214.875" text-anchor="end">1.28M dense</text>
+<rect x="212" y="190.9" width="241.9" height="24" rx="4" fill="#8b949e" fill-opacity="0.88"/>
+<line x1="453.4" y1="202.9" x2="454.5" y2="202.9" stroke="#ffffff" stroke-width="1.8"/>
+<text class="val" x="460.9" y="206.9">1.3539</text>
+<text class="lbl" x="202" y="245.125" text-anchor="end">DenseFFN Wide (768, 3×)</text>
+<text class="sub" x="202" y="258.125" text-anchor="end">1.92M dense</text>
+<rect x="212" y="234.1" width="179.7" height="24" rx="4" fill="#f0883e" fill-opacity="0.88"/>
+<line x1="389.2" y1="246.1" x2="394.2" y2="246.1" stroke="#ffffff" stroke-width="1.8"/>
+<text class="val" x="398.7" y="250.1">1.2886</text>
+<text class="lbl" x="202" y="288.375" text-anchor="end">TexFFN Cont-2D (64²×12)</text>
+<text class="sub" x="202" y="301.375" text-anchor="end">1.18M + 0.8M tex</text>
+<rect x="212" y="277.4" width="273.1" height="24" rx="4" fill="#a371f7" fill-opacity="0.88"/>
+<line x1="480.1" y1="289.4" x2="490.1" y2="289.4" stroke="#ffffff" stroke-width="1.8"/>
+<text class="val" x="492.1" y="293.4">1.3866</text>
+<text class="lbl" x="202" y="331.625" text-anchor="end">TexEngram 64² NoGate</text>
+<text class="sub" x="202" y="344.625" text-anchor="end">1.17M + 0.8M tex</text>
+<rect x="212" y="320.6" width="119.8" height="24" rx="4" fill="#388bfd" fill-opacity="0.88"/>
+<line x1="330.3" y1="332.6" x2="333.3" y2="332.6" stroke="#ffffff" stroke-width="1.8"/>
+<text class="val" x="338.8" y="336.6">1.2257</text>
+<text class="lbl" x="202" y="374.875" text-anchor="end">TexEngram 64² + Gate</text>
+<text class="sub" x="202" y="387.875" text-anchor="end">1.21M + 0.8M tex</text>
+<rect x="212" y="363.9" width="112.7" height="24" rx="4" fill="#2f81f7" fill-opacity="0.88"/>
+<line x1="322.1" y1="375.9" x2="327.4" y2="375.9" stroke="#ffffff" stroke-width="1.8"/>
+<text class="val" x="331.7" y="379.9">1.2183</text>
+<text class="lbl" x="202" y="418.125" text-anchor="end">TexEngram 128² + Gate</text>
+<text class="sub" x="202" y="431.125" text-anchor="end">1.21M + 3.2M tex</text>
+<rect x="212" y="407.1" width="83.4" height="24" rx="4" fill="#3fb950" fill-opacity="0.88"/>
+<line x1="291.0" y1="419.1" x2="299.7" y2="419.1" stroke="#ffffff" stroke-width="1.8"/>
+<text class="val" x="302.4" y="423.1">1.1875</text>
+<text class="lbl" x="202" y="461.375" text-anchor="end">TexEngram 256² + Gate</text>
+<text class="sub" x="202" y="474.375" text-anchor="end">1.21M + 12.6M tex</text>
+<rect x="212" y="450.4" width="70.3" height="24" rx="4" fill="#2ea043" fill-opacity="0.88"/>
+<line x1="277.8" y1="462.4" x2="286.8" y2="462.4" stroke="#ffffff" stroke-width="1.8"/>
+<text class="val" x="289.3" y="466.4">1.1738</text>
+<rect x="42" y="510" width="572" height="20" rx="4" fill="#1f6feb" fill-opacity="0.16" stroke="#388bfd" stroke-opacity="0.4"/>
+<text class="note" x="50" y="524">TexEngram-256 beats DenseFFN_Wide by -0.1148 BPB (74.32% vs 71.94% acc) | UNORM16 loss: +0.00001 BPB</text>
+<rect class="card" x="648" y="72" width="608" height="466"/>
+<text class="ptitle" x="666" y="98">B. Real Silicon FFN Latency (RTX 4070 Ti SUPER, N=65,536)</text>
+<text class="sub" x="666" y="116">Warp-specialized intra-SM HMMA || TEX UNORM16 (bit-exact 0.00e+00 vs 2-kernel Seq)</text>
+<line class="grid" x1="706" y1="434.0" x2="1232" y2="434.0"/>
+<text class="ax" x="698" y="438.0" text-anchor="end">0.0ms</text>
+<line class="grid" x1="706" y1="369.1" x2="1232" y2="369.1"/>
+<text class="ax" x="698" y="373.1" text-anchor="end">0.4ms</text>
+<line class="grid" x1="706" y1="304.2" x2="1232" y2="304.2"/>
+<text class="ax" x="698" y="308.2" text-anchor="end">0.8ms</text>
+<line class="grid" x1="706" y1="239.3" x2="1232" y2="239.3"/>
+<text class="ax" x="698" y="243.3" text-anchor="end">1.2ms</text>
+<line class="grid" x1="706" y1="174.3" x2="1232" y2="174.3"/>
+<text class="ax" x="698" y="178.3" text-anchor="end">1.6ms</text>
+<line x1="706" y1="332.3" x2="1232" y2="332.3" stroke="#8b949e" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="718.5" y="332.3" width="40.8" height="101.7" rx="4" fill="#6e7681" fill-opacity="0.9"/>
+<text class="val" x="738.9" y="326.3" text-anchor="middle">0.63ms</text>
+<text class="ax" x="738.9" y="450" text-anchor="middle" style="fill:#e6edf3;font-weight:600">DenseFFN Small</text>
+<text class="ax" x="738.9" y="464" text-anchor="middle">(192→256→192)</text>
+<text class="ax" x="738.9" y="478" text-anchor="middle" style="fill:#6e7681;font-size:10px">Baseline WMMA</text>
+<rect x="784.2" y="324.0" width="40.8" height="110.0" rx="4" fill="#a371f7" fill-opacity="0.9"/>
+<text class="val" x="804.6" y="318.0" text-anchor="middle">0.68ms</text>
+<text class="ax" x="804.6" y="450" text-anchor="middle" style="fill:#e6edf3;font-weight:600">Cont2D Fused</text>
+<text class="ax" x="804.6" y="464" text-anchor="middle">(128²×12, HMMA||TEX)</text>
+<text class="ax" x="804.6" y="478" text-anchor="middle" style="fill:#a371f7;font-size:10px">2.33× vs Wide</text>
+<rect x="850.0" y="316.0" width="40.8" height="118.0" rx="4" fill="#388bfd" fill-opacity="0.9"/>
+<text class="val" x="870.4" y="310.0" text-anchor="middle">0.73ms</text>
+<text class="ax" x="870.4" y="450" text-anchor="middle" style="fill:#e6edf3;font-weight:600">TexEngram 64²</text>
+<text class="ax" x="870.4" y="464" text-anchor="middle">(Fused HMMA||TEX)</text>
+<text class="ax" x="870.4" y="478" text-anchor="middle" style="fill:#388bfd;font-size:10px">2.17× vs Wide</text>
+<rect x="915.7" y="314.9" width="40.8" height="119.1" rx="4" fill="#3fb950" fill-opacity="0.9"/>
+<text class="val" x="936.1" y="308.9" text-anchor="middle">0.73ms</text>
+<text class="ax" x="936.1" y="450" text-anchor="middle" style="fill:#e6edf3;font-weight:600">TexEngram 128²</text>
+<text class="ax" x="936.1" y="464" text-anchor="middle">(Fused HMMA||TEX)</text>
+<text class="ax" x="936.1" y="478" text-anchor="middle" style="fill:#3fb950;font-size:10px">2.15× vs Wide</text>
+<rect x="981.5" y="316.2" width="40.8" height="117.8" rx="4" fill="#2ea043" fill-opacity="0.9"/>
+<text class="val" x="1001.9" y="310.2" text-anchor="middle">0.73ms</text>
+<text class="ax" x="1001.9" y="450" text-anchor="middle" style="fill:#e6edf3;font-weight:600">TexEngram 256²</text>
+<text class="ax" x="1001.9" y="464" text-anchor="middle">(Fused HMMA||TEX)</text>
+<text class="ax" x="1001.9" y="478" text-anchor="middle" style="fill:#2ea043;font-size:10px">2.18× vs Wide</text>
+<rect x="1047.2" y="313.6" width="40.8" height="120.4" rx="4" fill="#56d364" fill-opacity="0.9"/>
+<text class="val" x="1067.6" y="307.6" text-anchor="middle">0.74ms</text>
+<text class="ax" x="1067.6" y="450" text-anchor="middle" style="fill:#e6edf3;font-weight:600">TexEngram 256²</text>
+<text class="ax" x="1067.6" y="464" text-anchor="middle">(Fused HMMA||LDG)</text>
+<text class="ax" x="1067.6" y="478" text-anchor="middle" style="fill:#56d364;font-size:10px">TEX 1.02× vs LDG</text>
+<rect x="1113.0" y="287.9" width="40.8" height="146.1" rx="4" fill="#d29922" fill-opacity="0.9"/>
+<text class="val" x="1133.4" y="281.9" text-anchor="middle">0.90ms</text>
+<text class="ax" x="1133.4" y="450" text-anchor="middle" style="fill:#e6edf3;font-weight:600">TexEngram 256²</text>
+<text class="ax" x="1133.4" y="464" text-anchor="middle">(2-Kernel Seq)</text>
+<text class="ax" x="1133.4" y="478" text-anchor="middle" style="fill:#d29922;font-size:10px">No intra-SM fusion</text>
+<rect x="1178.7" y="177.5" width="40.8" height="256.5" rx="4" fill="#f0883e" fill-opacity="0.9"/>
+<text class="val" x="1199.1" y="171.5" text-anchor="middle">1.58ms</text>
+<text class="ax" x="1199.1" y="450" text-anchor="middle" style="fill:#e6edf3;font-weight:600">DenseFFN Wide</text>
+<text class="ax" x="1199.1" y="464" text-anchor="middle">(192→768→192, 3×)</text>
+<text class="ax" x="1199.1" y="478" text-anchor="middle" style="fill:#f0883e;font-size:10px">1.00× target</text>
+<rect x="666" y="510" width="572" height="20" rx="4" fill="#2ea043" fill-opacity="0.16" stroke="#3fb950" stroke-opacity="0.45"/>
+<text class="note" x="674" y="524">TexEngram-256 Fused: 0.726ms (2.18× faster than Wide-768, +0.099ms over Small, O(1) from 64²→256²!)</text>
+</svg>

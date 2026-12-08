@@ -1,0 +1,736 @@
+{
+  "records": [
+    {
+      "model": "tex_scalar_128",
+      "backend": "pytorch_fp32",
+      "pattern": "coherent",
+      "queries": 1024,
+      "median_ms": 0.12836799770593643,
+      "p95_ms": 0.17397280260920522,
+      "min_ms": 0.009216000325977802,
+      "gqueries_per_s": 0.007977066077993712
+    },
+    {
+      "model": "tex_scalar_128",
+      "backend": "pytorch_fp32",
+      "pattern": "coherent",
+      "queries": 65536,
+      "median_ms": 0.11484799906611443,
+      "p95_ms": 0.16917760521173475,
+      "min_ms": 0.0504320003092289,
+      "gqueries_per_s": 0.5706324927983547
+    },
+    {
+      "model": "tex_scalar_128",
+      "backend": "pytorch_fp32",
+      "pattern": "coherent",
+      "queries": 1048576,
+      "median_ms": 0.1653760001063347,
+      "p95_ms": 0.3145216077566144,
+      "min_ms": 0.05939200147986412,
+      "gqueries_per_s": 6.340557271464897
+    },
+    {
+      "model": "tex_scalar_128",
+      "backend": "pytorch_fp32",
+      "pattern": "random",
+      "queries": 1024,
+      "median_ms": 0.14233599603176117,
+      "p95_ms": 0.19747040346264816,
+      "min_ms": 0.018432000651955605,
+      "gqueries_per_s": 0.007194244804887601
+    },
+    {
+      "model": "tex_scalar_128",
+      "backend": "pytorch_fp32",
+      "pattern": "random",
+      "queries": 65536,
+      "median_ms": 0.12347199767827988,
+      "p95_ms": 0.16590719670057297,
+      "min_ms": 0.022304000332951546,
+      "gqueries_per_s": 0.530776218351641
+    },
+    {
+      "model": "tex_scalar_128",
+      "backend": "pytorch_fp32",
+      "pattern": "random",
+      "queries": 1048576,
+      "median_ms": 0.1141120009124279,
+      "p95_ms": 0.17435999959707257,
+      "min_ms": 0.03993599861860275,
+      "gqueries_per_s": 9.189007217608081
+    },
+    {
+      "model": "tex_rgba_64",
+      "backend": "pytorch_fp32",
+      "pattern": "coherent",
+      "queries": 1024,
+      "median_ms": 0.2361920028924942,
+      "p95_ms": 0.42056800574064224,
+      "min_ms": 0.14316800236701965,
+      "gqueries_per_s": 0.004335455847190925
+    },
+    {
+      "model": "tex_rgba_64",
+      "backend": "pytorch_fp32",
+      "pattern": "coherent",
+      "queries": 65536,
+      "median_ms": 0.16867200285196304,
+      "p95_ms": 0.2885039910674094,
+      "min_ms": 0.10956799983978271,
+      "gqueries_per_s": 0.38854106723045456
+    },
+    {
+      "model": "tex_rgba_64",
+      "backend": "pytorch_fp32",
+      "pattern": "coherent",
+      "queries": 1048576,
+      "median_ms": 0.28254400193691254,
+      "p95_ms": 0.36831199675798404,
+      "min_ms": 0.11452800035476685,
+      "gqueries_per_s": 3.7111953989882602
+    },
+    {
+      "model": "tex_rgba_64",
+      "backend": "pytorch_fp32",
+      "pattern": "random",
+      "queries": 1024,
+      "median_ms": 0.22988799959421158,
+      "p95_ms": 0.3115167871117592,
+      "min_ms": 0.10035199671983719,
+      "gqueries_per_s": 0.004454342992272414
+    },
+    {
+      "model": "tex_rgba_64",
+      "backend": "pytorch_fp32",
+      "pattern": "random",
+      "queries": 65536,
+      "median_ms": 0.22193600237369537,
+      "p95_ms": 0.3670687898993492,
+      "min_ms": 0.08601599931716919,
+      "gqueries_per_s": 0.2952923333711789
+    },
+    {
+      "model": "tex_rgba_64",
+      "backend": "pytorch_fp32",
+      "pattern": "random",
+      "queries": 1048576,
+      "median_ms": 0.17921599745750427,
+      "p95_ms": 0.3183039918541908,
+      "min_ms": 0.1340160071849823,
+      "gqueries_per_s": 5.850906252097492
+    },
+    {
+      "model": "tex_multires",
+      "backend": "pytorch_fp32",
+      "pattern": "coherent",
+      "queries": 1024,
+      "median_ms": 0.4259999990463257,
+      "p95_ms": 0.6790976017713546,
+      "min_ms": 0.25702399015426636,
+      "gqueries_per_s": 0.0024037558739258224
+    },
+    {
+      "model": "tex_multires",
+      "backend": "pytorch_fp32",
+      "pattern": "coherent",
+      "queries": 65536,
+      "median_ms": 0.31328000128269196,
+      "p95_ms": 0.6280496120452881,
+      "min_ms": 0.2539519965648651,
+      "gqueries_per_s": 0.20919305328035542
+    },
+    {
+      "model": "tex_multires",
+      "backend": "pytorch_fp32",
+      "pattern": "coherent",
+      "queries": 1048576,
+      "median_ms": 2.128607988357544,
+      "p95_ms": 2.5351167678833004,
+      "min_ms": 2.0305919647216797,
+      "gqueries_per_s": 0.4926111363554038
+    },
+    {
+      "model": "tex_multires",
+      "backend": "pytorch_fp32",
+      "pattern": "random",
+      "queries": 1024,
+      "median_ms": 0.29286399483680725,
+      "p95_ms": 0.470332795381546,
+      "min_ms": 0.17023999989032745,
+      "gqueries_per_s": 0.0034965035581468592
+    },
+    {
+      "model": "tex_multires",
+      "backend": "pytorch_fp32",
+      "pattern": "random",
+      "queries": 65536,
+      "median_ms": 0.3375200033187866,
+      "p95_ms": 0.5759391784667965,
+      "min_ms": 0.15769599378108978,
+      "gqueries_per_s": 0.19416923250649962
+    },
+    {
+      "model": "tex_multires",
+      "backend": "pytorch_fp32",
+      "pattern": "random",
+      "queries": 1048576,
+      "median_ms": 2.082287907600403,
+      "p95_ms": 2.6811470866203306,
+      "min_ms": 1.9650559425354004,
+      "gqueries_per_s": 0.5035691732025488
+    },
+    {
+      "model": "mesh_reg_128",
+      "backend": "pytorch_fp32",
+      "pattern": "coherent",
+      "queries": 1024,
+      "median_ms": 0.620959997177124,
+      "p95_ms": 0.7909791857004166,
+      "min_ms": 0.36556801199913025,
+      "gqueries_per_s": 0.0016490595282386798
+    },
+    {
+      "model": "mesh_reg_128",
+      "backend": "pytorch_fp32",
+      "pattern": "coherent",
+      "queries": 65536,
+      "median_ms": 0.5683840215206146,
+      "p95_ms": 0.7159952014684675,
+      "min_ms": 0.4628480076789856,
+      "gqueries_per_s": 0.11530232645293158
+    },
+    {
+      "model": "mesh_reg_128",
+      "backend": "pytorch_fp32",
+      "pattern": "coherent",
+      "queries": 1048576,
+      "median_ms": 0.6042239964008331,
+      "p95_ms": 0.8149311929941176,
+      "min_ms": 0.4339520037174225,
+      "gqueries_per_s": 1.7354093949363614
+    },
+    {
+      "model": "mesh_reg_128",
+      "backend": "pytorch_fp32",
+      "pattern": "random",
+      "queries": 1024,
+      "median_ms": 0.572048008441925,
+      "p95_ms": 0.8254640072584152,
+      "min_ms": 0.32153600454330444,
+      "gqueries_per_s": 0.0017900595490036703
+    },
+    {
+      "model": "mesh_reg_128",
+      "backend": "pytorch_fp32",
+      "pattern": "random",
+      "queries": 65536,
+      "median_ms": 0.5791679918766022,
+      "p95_ms": 0.7629824191331863,
+      "min_ms": 0.41868799924850464,
+      "gqueries_per_s": 0.11315542453865982
+    },
+    {
+      "model": "mesh_reg_128",
+      "backend": "pytorch_fp32",
+      "pattern": "random",
+      "queries": 1048576,
+      "median_ms": 0.5454079806804657,
+      "p95_ms": 0.762294381856918,
+      "min_ms": 0.41471999883651733,
+      "gqueries_per_s": 1.9225534593237312
+    },
+    {
+      "model": "mlp_relu_16k",
+      "backend": "pytorch_fp32",
+      "pattern": "coherent",
+      "queries": 1024,
+      "median_ms": 0.20454400032758713,
+      "p95_ms": 0.28836320489645,
+      "min_ms": 0.1669120043516159,
+      "gqueries_per_s": 0.005006257814260082
+    },
+    {
+      "model": "mlp_relu_16k",
+      "backend": "pytorch_fp32",
+      "pattern": "coherent",
+      "queries": 65536,
+      "median_ms": 0.5000479817390442,
+      "p95_ms": 0.5374079793691635,
+      "min_ms": 0.4423680007457733,
+      "gqueries_per_s": 0.1310594230819248
+    },
+    {
+      "model": "mlp_relu_16k",
+      "backend": "pytorch_fp32",
+      "pattern": "coherent",
+      "queries": 1048576,
+      "median_ms": 8.18995189666748,
+      "p95_ms": 8.399615621566772,
+      "min_ms": 7.7117438316345215,
+      "gqueries_per_s": 0.12803200961737873
+    },
+    {
+      "model": "mlp_relu_16k",
+      "backend": "pytorch_fp32",
+      "pattern": "random",
+      "queries": 1024,
+      "median_ms": 0.20241600275039673,
+      "p95_ms": 0.3084880068898201,
+      "min_ms": 0.12415999919176102,
+      "gqueries_per_s": 0.005058888556665726
+    },
+    {
+      "model": "mlp_relu_16k",
+      "backend": "pytorch_fp32",
+      "pattern": "random",
+      "queries": 65536,
+      "median_ms": 0.5167520046234131,
+      "p95_ms": 0.5780991733074187,
+      "min_ms": 0.44441598653793335,
+      "gqueries_per_s": 0.1268229235951583
+    },
+    {
+      "model": "mlp_relu_16k",
+      "backend": "pytorch_fp32",
+      "pattern": "random",
+      "queries": 1048576,
+      "median_ms": 8.108959674835205,
+      "p95_ms": 8.812210035324096,
+      "min_ms": 7.739391803741455,
+      "gqueries_per_s": 0.1293107922652618
+    },
+    {
+      "model": "mlp_relu_16k",
+      "backend": "pytorch_fp16",
+      "pattern": "coherent",
+      "queries": 1024,
+      "median_ms": 0.1459359973669052,
+      "p95_ms": 0.2105648040771484,
+      "min_ms": 0.1013759970664978,
+      "gqueries_per_s": 0.007016774603085137
+    },
+    {
+      "model": "mlp_relu_16k",
+      "backend": "pytorch_fp16",
+      "pattern": "coherent",
+      "queries": 65536,
+      "median_ms": 0.1459360048174858,
+      "p95_ms": 0.1884287945926189,
+      "min_ms": 0.1316480040550232,
+      "gqueries_per_s": 0.4490735516705579
+    },
+    {
+      "model": "mlp_relu_16k",
+      "backend": "pytorch_fp16",
+      "pattern": "coherent",
+      "queries": 1048576,
+      "median_ms": 3.653663992881775,
+      "p95_ms": 4.221652770042418,
+      "min_ms": 3.550271987915039,
+      "gqueries_per_s": 0.2869930026523733
+    },
+    {
+      "model": "mlp_relu_16k",
+      "backend": "pytorch_fp16",
+      "pattern": "random",
+      "queries": 1024,
+      "median_ms": 0.15081600099802017,
+      "p95_ms": 0.18958880454301827,
+      "min_ms": 0.05164799839258194,
+      "gqueries_per_s": 0.0067897304876386585
+    },
+    {
+      "model": "mlp_relu_16k",
+      "backend": "pytorch_fp16",
+      "pattern": "random",
+      "queries": 65536,
+      "median_ms": 0.17403200268745422,
+      "p95_ms": 0.19624960348010062,
+      "min_ms": 0.1361600011587143,
+      "gqueries_per_s": 0.3765744172794284
+    },
+    {
+      "model": "mlp_relu_16k",
+      "backend": "pytorch_fp16",
+      "pattern": "random",
+      "queries": 1048576,
+      "median_ms": 3.622767925262451,
+      "p95_ms": 4.299366354942321,
+      "min_ms": 3.55020809173584,
+      "gqueries_per_s": 0.289440566338247
+    },
+    {
+      "model": "mlp_relu_16k",
+      "backend": "triton_fused_fp16",
+      "pattern": "coherent",
+      "queries": 1024,
+      "median_ms": 0.019855999387800694,
+      "p95_ms": 0.05142559967935085,
+      "min_ms": 0.008191999979317188,
+      "gqueries_per_s": 0.05157131504693409,
+      "fp16_ref_rms": 0.00034874750417657197
+    },
+    {
+      "model": "mlp_relu_16k",
+      "backend": "triton_fused_fp16",
+      "pattern": "coherent",
+      "queries": 65536,
+      "median_ms": 0.05265599861741066,
+      "p95_ms": 0.08257279805839059,
+      "min_ms": 0.04505600035190582,
+      "gqueries_per_s": 1.2446065352624531,
+      "fp16_ref_rms": 0.00034874750417657197
+    },
+    {
+      "model": "mlp_relu_16k",
+      "backend": "triton_fused_fp16",
+      "pattern": "coherent",
+      "queries": 1048576,
+      "median_ms": 0.607232004404068,
+      "p95_ms": 0.6270688056945801,
+      "min_ms": 0.580672025680542,
+      "gqueries_per_s": 1.726812803664825,
+      "fp16_ref_rms": 0.00034874750417657197
+    },
+    {
+      "model": "mlp_relu_16k",
+      "backend": "triton_fused_fp16",
+      "pattern": "random",
+      "queries": 1024,
+      "median_ms": 0.01711999997496605,
+      "p95_ms": 0.03596320059150457,
+      "min_ms": 0.008128000423312187,
+      "gqueries_per_s": 0.059813084199612024,
+      "fp16_ref_rms": 0.00034874750417657197
+    },
+    {
+      "model": "mlp_relu_16k",
+      "backend": "triton_fused_fp16",
+      "pattern": "random",
+      "queries": 65536,
+      "median_ms": 0.06132800132036209,
+      "p95_ms": 0.08604959920048713,
+      "min_ms": 0.045184001326560974,
+      "gqueries_per_s": 1.0686146391377795,
+      "fp16_ref_rms": 0.00034874750417657197
+    },
+    {
+      "model": "mlp_relu_16k",
+      "backend": "triton_fused_fp16",
+      "pattern": "random",
+      "queries": 1048576,
+      "median_ms": 0.6075200140476227,
+      "p95_ms": 0.6328432261943817,
+      "min_ms": 0.5836799740791321,
+      "gqueries_per_s": 1.7259941660420812,
+      "fp16_ref_rms": 0.00034874750417657197
+    },
+    {
+      "model": "mlp_fourier_16k",
+      "backend": "pytorch_fp32",
+      "pattern": "coherent",
+      "queries": 1024,
+      "median_ms": 0.15187200158834457,
+      "p95_ms": 0.24017760083079298,
+      "min_ms": 0.1324159950017929,
+      "gqueries_per_s": 0.006742519946340043
+    },
+    {
+      "model": "mlp_fourier_16k",
+      "backend": "pytorch_fp32",
+      "pattern": "coherent",
+      "queries": 65536,
+      "median_ms": 0.603632003068924,
+      "p95_ms": 0.6482367724180221,
+      "min_ms": 0.536575973033905,
+      "gqueries_per_s": 0.10856945898628402
+    },
+    {
+      "model": "mlp_fourier_16k",
+      "backend": "pytorch_fp32",
+      "pattern": "coherent",
+      "queries": 1048576,
+      "median_ms": 11.920383930206299,
+      "p95_ms": 12.689613103866577,
+      "min_ms": 10.802271842956543,
+      "gqueries_per_s": 0.08796495197968451
+    },
+    {
+      "model": "mlp_fourier_16k",
+      "backend": "pytorch_fp32",
+      "pattern": "random",
+      "queries": 1024,
+      "median_ms": 0.15465599298477173,
+      "p95_ms": 0.21629920601844788,
+      "min_ms": 0.13327999413013458,
+      "gqueries_per_s": 0.0066211465862873395
+    },
+    {
+      "model": "mlp_fourier_16k",
+      "backend": "pytorch_fp32",
+      "pattern": "random",
+      "queries": 65536,
+      "median_ms": 0.6133120059967041,
+      "p95_ms": 0.6569983929395675,
+      "min_ms": 0.5806080102920532,
+      "gqueries_per_s": 0.10685588959488294
+    },
+    {
+      "model": "mlp_fourier_16k",
+      "backend": "pytorch_fp32",
+      "pattern": "random",
+      "queries": 1048576,
+      "median_ms": 11.232128143310547,
+      "p95_ms": 11.89767003059387,
+      "min_ms": 10.73971176147461,
+      "gqueries_per_s": 0.09335506028966509
+    },
+    {
+      "model": "mlp_fourier_16k",
+      "backend": "pytorch_fp16",
+      "pattern": "coherent",
+      "queries": 1024,
+      "median_ms": 0.16152000427246094,
+      "p95_ms": 0.22410240098834033,
+      "min_ms": 0.08191999793052673,
+      "gqueries_per_s": 0.0063397719967407855
+    },
+    {
+      "model": "mlp_fourier_16k",
+      "backend": "pytorch_fp16",
+      "pattern": "coherent",
+      "queries": 65536,
+      "median_ms": 0.19439999759197235,
+      "p95_ms": 0.23574239537119862,
+      "min_ms": 0.16486400365829468,
+      "gqueries_per_s": 0.3371193457396744
+    },
+    {
+      "model": "mlp_fourier_16k",
+      "backend": "pytorch_fp16",
+      "pattern": "coherent",
+      "queries": 1048576,
+      "median_ms": 4.869983911514282,
+      "p95_ms": 5.807678198814392,
+      "min_ms": 4.774112224578857,
+      "gqueries_per_s": 0.21531405833206416
+    },
+    {
+      "model": "mlp_fourier_16k",
+      "backend": "pytorch_fp16",
+      "pattern": "random",
+      "queries": 1024,
+      "median_ms": 0.15799999982118607,
+      "p95_ms": 0.24227840676903722,
+      "min_ms": 0.13305599987506866,
+      "gqueries_per_s": 0.006481012665562629
+    },
+    {
+      "model": "mlp_fourier_16k",
+      "backend": "pytorch_fp16",
+      "pattern": "random",
+      "queries": 65536,
+      "median_ms": 0.1897760033607483,
+      "p95_ms": 0.2245136000216007,
+      "min_ms": 0.1658879965543747,
+      "gqueries_per_s": 0.34533343963104524
+    },
+    {
+      "model": "mlp_fourier_16k",
+      "backend": "pytorch_fp16",
+      "pattern": "random",
+      "queries": 1048576,
+      "median_ms": 4.866559982299805,
+      "p95_ms": 5.618875288963318,
+      "min_ms": 4.775936126708984,
+      "gqueries_per_s": 0.21546554523396036
+    },
+    {
+      "model": "siren_16k",
+      "backend": "pytorch_fp32",
+      "pattern": "coherent",
+      "queries": 1024,
+      "median_ms": 0.13367999345064163,
+      "p95_ms": 0.1987008064985275,
+      "min_ms": 0.12230399996042252,
+      "gqueries_per_s": 0.0076600841574553874
+    },
+    {
+      "model": "siren_16k",
+      "backend": "pytorch_fp32",
+      "pattern": "coherent",
+      "queries": 65536,
+      "median_ms": 0.6840640008449554,
+      "p95_ms": 0.7311200141906737,
+      "min_ms": 0.6277120113372803,
+      "gqueries_per_s": 0.09580390127100677
+    },
+    {
+      "model": "siren_16k",
+      "backend": "pytorch_fp32",
+      "pattern": "coherent",
+      "queries": 1048576,
+      "median_ms": 12.131296157836914,
+      "p95_ms": 12.752364778518677,
+      "min_ms": 11.23840045928955,
+      "gqueries_per_s": 0.08643561136067159
+    },
+    {
+      "model": "siren_16k",
+      "backend": "pytorch_fp32",
+      "pattern": "random",
+      "queries": 1024,
+      "median_ms": 0.13038400560617447,
+      "p95_ms": 0.18037600144743918,
+      "min_ms": 0.11468800157308578,
+      "gqueries_per_s": 0.007853724045670118
+    },
+    {
+      "model": "siren_16k",
+      "backend": "pytorch_fp32",
+      "pattern": "random",
+      "queries": 65536,
+      "median_ms": 0.687967985868454,
+      "p95_ms": 0.7383552193641663,
+      "min_ms": 0.6338559985160828,
+      "gqueries_per_s": 0.09526024661928253
+    },
+    {
+      "model": "siren_16k",
+      "backend": "pytorch_fp32",
+      "pattern": "random",
+      "queries": 1048576,
+      "median_ms": 12.278719902038574,
+      "p95_ms": 12.850059461593627,
+      "min_ms": 11.268095970153809,
+      "gqueries_per_s": 0.08539782716485862
+    },
+    {
+      "model": "siren_16k",
+      "backend": "pytorch_fp16",
+      "pattern": "coherent",
+      "queries": 1024,
+      "median_ms": 0.13632000237703323,
+      "p95_ms": 0.2293232031166553,
+      "min_ms": 0.11430399864912033,
+      "gqueries_per_s": 0.007511736958218541
+    },
+    {
+      "model": "siren_16k",
+      "backend": "pytorch_fp16",
+      "pattern": "coherent",
+      "queries": 65536,
+      "median_ms": 0.20479999482631683,
+      "p95_ms": 0.23572480529546735,
+      "min_ms": 0.14847999811172485,
+      "gqueries_per_s": 0.3200000080838801
+    },
+    {
+      "model": "siren_16k",
+      "backend": "pytorch_fp16",
+      "pattern": "coherent",
+      "queries": 1048576,
+      "median_ms": 5.419008016586304,
+      "p95_ms": 6.156340742111206,
+      "min_ms": 5.332672119140625,
+      "gqueries_per_s": 0.19349962147879401
+    },
+    {
+      "model": "siren_16k",
+      "backend": "pytorch_fp16",
+      "pattern": "random",
+      "queries": 1024,
+      "median_ms": 0.20047999918460846,
+      "p95_ms": 0.23055200353264801,
+      "min_ms": 0.1072319969534874,
+      "gqueries_per_s": 0.00510774144136477
+    },
+    {
+      "model": "siren_16k",
+      "backend": "pytorch_fp16",
+      "pattern": "random",
+      "queries": 65536,
+      "median_ms": 0.2186879962682724,
+      "p95_ms": 0.24731519669294355,
+      "min_ms": 0.17817600071430206,
+      "gqueries_per_s": 0.29967808530105433
+    },
+    {
+      "model": "siren_16k",
+      "backend": "pytorch_fp16",
+      "pattern": "random",
+      "queries": 1048576,
+      "median_ms": 5.420543909072876,
+      "p95_ms": 6.173915147781372,
+      "min_ms": 5.294079780578613,
+      "gqueries_per_s": 0.19344479402609385
+    },
+    {
+      "model": "siren_16k",
+      "backend": "triton_fused_fp16",
+      "pattern": "coherent",
+      "queries": 1024,
+      "median_ms": 0.04966400004923344,
+      "p95_ms": 0.07864960171282291,
+      "min_ms": 0.04608000069856644,
+      "gqueries_per_s": 0.020618556680591125,
+      "fp16_ref_rms": 0.0004462486249394715
+    },
+    {
+      "model": "siren_16k",
+      "backend": "triton_fused_fp16",
+      "pattern": "coherent",
+      "queries": 65536,
+      "median_ms": 0.42956799268722534,
+      "p95_ms": 0.4362655982375145,
+      "min_ms": 0.3901439905166626,
+      "gqueries_per_s": 0.15256257709060206,
+      "fp16_ref_rms": 0.0004462486249394715
+    },
+    {
+      "model": "siren_16k",
+      "backend": "triton_fused_fp16",
+      "pattern": "coherent",
+      "queries": 1048576,
+      "median_ms": 6.238208055496216,
+      "p95_ms": 6.753998208045959,
+      "min_ms": 5.702879905700684,
+      "gqueries_per_s": 0.16808929594391211,
+      "fp16_ref_rms": 0.0004462486249394715
+    },
+    {
+      "model": "siren_16k",
+      "backend": "triton_fused_fp16",
+      "pattern": "random",
+      "queries": 1024,
+      "median_ms": 0.04572799988090992,
+      "p95_ms": 0.08195359818637371,
+      "min_ms": 0.043136000633239746,
+      "gqueries_per_s": 0.022393282073714525,
+      "fp16_ref_rms": 0.0004462486249394715
+    },
+    {
+      "model": "siren_16k",
+      "backend": "triton_fused_fp16",
+      "pattern": "random",
+      "queries": 65536,
+      "median_ms": 0.4168800115585327,
+      "p95_ms": 0.4458527952432632,
+      "min_ms": 0.3758080005645752,
+      "gqueries_per_s": 0.15720590621505082,
+      "fp16_ref_rms": 0.0004462486249394715
+    },
+    {
+      "model": "siren_16k",
+      "backend": "triton_fused_fp16",
+      "pattern": "random",
+      "queries": 1048576,
+      "median_ms": 5.767215967178345,
+      "p95_ms": 6.334566283226012,
+      "min_ms": 5.72108793258667,
+      "gqueries_per_s": 0.18181666959717202,
+      "fp16_ref_rms": 0.0004462486249394715
+    }
+  ]
+}

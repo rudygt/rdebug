@@ -1,0 +1,8 @@
+{
+  "N": 65536, "d_model": 192,
+  "records": [
+    {"res": 64, "layer_tex_params": 196608, "small_ms": 0.625600, "wide_ms": 1.581056, "tex_only_ms": 0.132672, "seq_ms": 0.988160, "fused_ms": 0.702464, "speedup_vs_seq": 1.406706, "speedup_vs_wide": 2.250729, "pct_tex_hidden": 42.064636, "max_diff": 0.000000e+00},
+    {"res": 128, "layer_tex_params": 786432, "small_ms": 0.625600, "wide_ms": 1.581056, "tex_only_ms": 0.133024, "seq_ms": 0.982016, "fused_ms": 0.677824, "speedup_vs_seq": 1.448777, "speedup_vs_wide": 2.332546, "pct_tex_hidden": 60.740891, "max_diff": 0.000000e+00},
+    {"res": 256, "layer_tex_params": 3145728, "small_ms": 0.625600, "wide_ms": 1.581056, "tex_only_ms": 0.146080, "seq_ms": 1.002208, "fused_ms": 0.714752, "speedup_vs_seq": 1.402176, "speedup_vs_wide": 2.212034, "pct_tex_hidden": 38.970402, "max_diff": 0.000000e+00}
+  ]
+}

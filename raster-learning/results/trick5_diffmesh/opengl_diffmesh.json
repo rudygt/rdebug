@@ -1,0 +1,17 @@
+{
+  "renderer": "D3D12 (NVIDIA GeForce RTX 4070 Ti SUPER)",
+  "records": [
+    {"tag": "S4_V128", "n_verts": 128, "n_tris": 226, "R": 256, "gpu_pipe_ms": 0.000614, "gpix_per_s": 106.666667, "gl_psnr": 34.221041, "py_psnr": 34.052330},
+    {"tag": "S4_V128", "n_verts": 128, "n_tris": 226, "R": 1024, "gpu_pipe_ms": 0.005939, "gpix_per_s": 176.551724, "gl_psnr": 0.000000, "py_psnr": 34.052330},
+    {"tag": "S4_V128", "n_verts": 128, "n_tris": 226, "R": 2048, "gpu_pipe_ms": 0.022016, "gpix_per_s": 190.511628, "gl_psnr": 0.000000, "py_psnr": 34.052330},
+    {"tag": "S4_V256", "n_verts": 256, "n_tris": 482, "R": 256, "gpu_pipe_ms": 0.000717, "gpix_per_s": 91.428571, "gl_psnr": 41.496272, "py_psnr": 41.727422},
+    {"tag": "S4_V256", "n_verts": 256, "n_tris": 482, "R": 1024, "gpu_pipe_ms": 0.006246, "gpix_per_s": 167.868852, "gl_psnr": 0.000000, "py_psnr": 41.727422},
+    {"tag": "S4_V256", "n_verts": 256, "n_tris": 482, "R": 2048, "gpu_pipe_ms": 0.022426, "gpix_per_s": 187.031963, "gl_psnr": 0.000000, "py_psnr": 41.727422},
+    {"tag": "S3_V256", "n_verts": 256, "n_tris": 482, "R": 256, "gpu_pipe_ms": 0.000717, "gpix_per_s": 91.428571, "gl_psnr": 49.323455, "py_psnr": 49.322881},
+    {"tag": "S3_V256", "n_verts": 256, "n_tris": 482, "R": 1024, "gpu_pipe_ms": 0.006042, "gpix_per_s": 173.559322, "gl_psnr": 0.000000, "py_psnr": 49.322881},
+    {"tag": "S3_V256", "n_verts": 256, "n_tris": 482, "R": 2048, "gpu_pipe_ms": 0.022016, "gpix_per_s": 190.511628, "gl_psnr": 0.000000, "py_psnr": 49.322881},
+    {"tag": "S3_V512", "n_verts": 512, "n_tris": 994, "R": 256, "gpu_pipe_ms": 0.000819, "gpix_per_s": 80.000000, "gl_psnr": 51.746529, "py_psnr": 51.745102},
+    {"tag": "S3_V512", "n_verts": 512, "n_tris": 994, "R": 1024, "gpu_pipe_ms": 0.006451, "gpix_per_s": 162.539683, "gl_psnr": 0.000000, "py_psnr": 51.745102},
+    {"tag": "S3_V512", "n_verts": 512, "n_tris": 994, "R": 2048, "gpu_pipe_ms": 0.022426, "gpix_per_s": 187.031963, "gl_psnr": 0.000000, "py_psnr": 51.745102}
+  ]
+}

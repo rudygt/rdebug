@@ -1,0 +1,74 @@
+{
+  "records": [
+    {
+      "model": "ByteLM",
+      "params": 1924480,
+      "train_sec": 9.118288573001337,
+      "train_mb_s": 1.6171455730915085,
+      "test_bpb": 2.385211902078149,
+      "test_acc_pct": 51.50065287947655,
+      "val_bpb_at_8s": 2.217920179057431,
+      "steps_at_8s": 1050,
+      "utf8_valid_pct": 100.0,
+      "inf_mb_s_bs32": 4.9406861559079225,
+      "inf_mb_s_bs256": 6.453591658274836,
+      "sample": "for put of his hand: / To bite is from better in the silen, / I am for that would our foes of him about heir. "
+    },
+    {
+      "model": "Pixel_RGB_Indep",
+      "params": 1987392,
+      "train_sec": 6.791359751001437,
+      "train_mb_s": 2.1712294062798914,
+      "test_bpb": 3.8631870297089157,
+      "test_acc_pct": 25.116170831024647,
+      "val_bpb_at_8s": 3.7917372114702275,
+      "steps_at_8s": 1200,
+      "utf8_valid_pct": 100.0,
+      "inf_mb_s_bs32": 4.413488778722095,
+      "inf_mb_s_bs256": 19.32756150926567,
+      "sample": "Ia iror thet foule. /  / GISX / Uiat balre  eir lpoday naye toe pow / rrnt l worrn / Ae peonr gierkane / uoef "
+    },
+    {
+      "model": "Pixel_RGB_LocalAR",
+      "params": 2114752,
+      "train_sec": 8.729483377999713,
+      "train_mb_s": 1.6891721264012338,
+      "test_bpb": 2.9775418171641044,
+      "test_acc_pct": 39.75341893732548,
+      "val_bpb_at_8s": 2.9059259066803453,
+      "steps_at_8s": 1150,
+      "utf8_valid_pct": 100.0,
+      "inf_mb_s_bs32": 3.3662655464898426,
+      "inf_mb_s_bs256": 17.201411084481467,
+      "sample": "I raisen: you leave lere in gonun grom to mad / The seil. /  / SICINIUS: / Ay suron anough tee is him-abchat h"
+    },
+    {
+      "model": "PatchEmbed_LocalAR",
+      "params": 2130368,
+      "train_sec": 9.052628044999437,
+      "train_mb_s": 1.6288750544815869,
+      "test_bpb": 2.664636831559154,
+      "test_acc_pct": 47.682292461395264,
+      "val_bpb_at_8s": 2.471195127126698,
+      "steps_at_8s": 1100,
+      "utf8_valid_pct": 100.0,
+      "inf_mb_s_bs32": 4.191499093014172,
+      "inf_mb_s_bs256": 17.493508104110074,
+      "sample": "for purpose that way precipe injoin this; / Sir, I smill done of the come would, / That seriate the part him f"
+    },
+    {
+      "model": "Tex3D_RGB_LocalAR",
+      "params": 2277568,
+      "train_sec": 8.976687680002215,
+      "train_mb_s": 1.642654899629566,
+      "test_bpb": 2.976376531514919,
+      "test_acc_pct": 39.836223125457764,
+      "val_bpb_at_8s": 2.911660700420113,
+      "steps_at_8s": 1100,
+      "utf8_valid_pct": 100.0,
+      "inf_mb_s_bs32": 3.6582925426231765,
+      "inf_mb_s_bs256": 17.27434256347967,
+      "sample": "I prouengir siles toled binng auf groping madeste thile he to that; / That our and foreen my me a pare him for"
+    }
+  ]
+}

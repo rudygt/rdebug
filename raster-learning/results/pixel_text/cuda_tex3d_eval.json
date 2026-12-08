@@ -1,0 +1,7 @@
+{
+  "n_triplets": 18590,
+  "fp32_rms": 4.3292e-04, "fp32_max": 3.7544e-03,
+  "u16_rms": 4.3257e-04, "u16_max": 3.7679e-03,
+  "bench_1m_fp32_ms": 0.030528, "bench_1m_fp32_gbps_utf8": 103.044026,
+  "bench_1m_u16_ms": 0.016448, "bench_1m_u16_gbps_utf8": 191.252913
+}
