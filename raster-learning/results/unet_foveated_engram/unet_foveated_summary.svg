@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="560" viewBox="0 0 1360 560">
+<style>
+      .bg { fill: #0d1117; }
+      .card { fill: #161b22; stroke: #30363d; stroke-width: 1.2; rx: 10; }
+      .title { font: 700 19.5px 'Segoe UI', system-ui, sans-serif; fill: #f0f6fc; }
+      .sub { font: 400 12px 'Segoe UI', system-ui, sans-serif; fill: #8b949e; }
+      .ptitle { font: 700 14.5px 'Segoe UI', system-ui, sans-serif; fill: #e6edf3; }
+      .ax { font: 500 11px 'Segoe UI', system-ui, sans-serif; fill: #8b949e; }
+      .lbl { font: 600 11px 'Segoe UI', system-ui, sans-serif; fill: #e6edf3; }
+      .val { font: 700 11px 'Consolas', monospace; fill: #f0f6fc; }
+      .note { font: 500 10.5px 'Segoe UI', system-ui, sans-serif; fill: #c9d1d9; }
+      .grid { stroke: #21262d; stroke-width: 1; stroke-dasharray: 3,3; }
+    </style>
+<rect class="bg" x="0" y="0" width="1360" height="560"/>
+<text class="title" x="24" y="32">U-Net (g=4) + Skinny Trunk + TexEngram UNORM16 + 2-Level Foveated Tile Memory</text>
+<text class="sub" x="24" y="51">TinyStories 19.4 MB (2 seeds, verified leak = 0.000000, UNORM16 Δ = 0.00000 BPB)  |  960B horizon (4×192B past tiles + 192B active)  |  250 long stories, 1,056 distant entity bytes</text>
+<rect class="card" x="20" y="68" width="434" height="472"/>
+<text class="ptitle" x="36" y="92">A. Overall Held-Out Test BPB (↓ better)</text>
+<text class="sub" x="36" y="109">TexEngram rescues U-Net g=4 by −0.173 BPB &amp; beats Wide!</text>
+<line class="grid" x1="201.3" y1="132" x2="201.3" y2="472"/>
+<text class="ax" x="201.3" y="488" text-anchor="middle">1.15</text>
+<line class="grid" x1="233.5" y1="132" x2="233.5" y2="472"/>
+<text class="ax" x="233.5" y="488" text-anchor="middle">1.20</text>
+<line class="grid" x1="265.7" y1="132" x2="265.7" y2="472"/>
+<text class="ax" x="265.7" y="488" text-anchor="middle">1.25</text>
+<line class="grid" x1="297.9" y1="132" x2="297.9" y2="472"/>
+<text class="ax" x="297.9" y="488" text-anchor="middle">1.30</text>
+<line class="grid" x1="330.1" y1="132" x2="330.1" y2="472"/>
+<text class="ax" x="330.1" y="488" text-anchor="middle">1.35</text>
+<line class="grid" x1="362.2" y1="132" x2="362.2" y2="472"/>
+<text class="ax" x="362.2" y="488" text-anchor="middle">1.40</text>
+<text class="ax" x="285.0" y="505" text-anchor="middle">Held-Out Test BPB (FP32 = UNORM16)</text>
+<line x1="291.0" y1="128" x2="291.0" y2="474" stroke="#f0883e" stroke-width="1.3" stroke-dasharray="5,4"/>
+<text class="lbl" x="174" y="160.28571428571428" text-anchor="end">U-Net g=4 Pure Dense</text>
+<rect x="182" y="145.3" width="184.4" height="22" rx="4" fill="#f85149" fill-opacity="0.9"/>
+<text class="val" x="372.4" y="160.28571428571428">1.4065</text>
+<text class="lbl" x="174" y="208.85714285714283" text-anchor="end">U-Net g=4 + Foveated</text>
+<rect x="182" y="193.9" width="173.4" height="22" rx="4" fill="#d29922" fill-opacity="0.9"/>
+<text class="val" x="361.4" y="208.85714285714283">1.3893</text>
+<text class="lbl" x="174" y="257.42857142857144" text-anchor="end">Flat Dense Wide (768)</text>
+<rect x="182" y="242.4" width="109.0" height="22" rx="4" fill="#f0883e" fill-opacity="0.9"/>
+<text class="val" x="297.0" y="257.42857142857144">1.2893</text>
+<text class="lbl" x="174" y="306.0" text-anchor="end">U-Net Skinny + TexEngram</text>
+<rect x="182" y="291.0" width="73.0" height="22" rx="4" fill="#388bfd" fill-opacity="0.9"/>
+<text class="val" x="261.0" y="306.0">1.2335</text>
+<text class="lbl" x="174" y="354.57142857142856" text-anchor="end">U-Net + Engram + Fov</text>
+<rect x="182" y="339.6" width="67.3" height="22" rx="4" fill="#2f81f7" fill-opacity="0.9"/>
+<text class="val" x="255.3" y="354.57142857142856">1.2246</text>
+<text class="lbl" x="174" y="403.1428571428571" text-anchor="end">Flat + TexEngram (T#1)</text>
+<rect x="182" y="388.1" width="35.1" height="22" rx="4" fill="#3fb950" fill-opacity="0.9"/>
+<text class="val" x="223.1" y="403.1428571428571">1.1745</text>
+<text class="lbl" x="174" y="451.7142857142857" text-anchor="end">Flat + Engram + Fov</text>
+<rect x="182" y="436.7" width="37.8" height="22" rx="4" fill="#2ea043" fill-opacity="0.9"/>
+<text class="val" x="225.8" y="451.7142857142857">1.1788</text>
+<rect x="36" y="512" width="402" height="20" rx="4" fill="#1f6feb" fill-opacity="0.16" stroke="#388bfd" stroke-opacity="0.4"/>
+<text class="note" x="44" y="526">U-Net PureDense: 1.4065 → +Skinny+Engram+Fov: 1.2246 (−0.182 BPB!)</text>
+<rect class="card" x="470" y="68" width="434" height="472"/>
+<text class="ptitle" x="486" y="92">B. Distant-Entity Recall BPB (past_tiles 0..767)</text>
+<text class="sub" x="486" y="109">Solid = with Foveated Memory  |  Hollow dot = past_tiles ablated</text>
+<line class="grid" x1="655.8" y1="132" x2="655.8" y2="472"/>
+<text class="ax" x="655.8" y="488" text-anchor="middle">2.10</text>
+<line class="grid" x1="685.5" y1="132" x2="685.5" y2="472"/>
+<text class="ax" x="685.5" y="488" text-anchor="middle">2.20</text>
+<line class="grid" x1="715.2" y1="132" x2="715.2" y2="472"/>
+<text class="ax" x="715.2" y="488" text-anchor="middle">2.30</text>
+<line class="grid" x1="744.9" y1="132" x2="744.9" y2="472"/>
+<text class="ax" x="744.9" y="488" text-anchor="middle">2.40</text>
+<line class="grid" x1="774.6" y1="132" x2="774.6" y2="472"/>
+<text class="ax" x="774.6" y="488" text-anchor="middle">2.50</text>
+<line class="grid" x1="804.3" y1="132" x2="804.3" y2="472"/>
+<text class="ax" x="804.3" y="488" text-anchor="middle">2.60</text>
+<text class="ax" x="736.0" y="505" text-anchor="middle">Proper-Noun Entity Recall BPB (↓ better)</text>
+<text class="lbl" x="624" y="160.28571428571428" text-anchor="end">U-Net g=4 Pure Dense</text>
+<rect x="632" y="145.3" width="132.3" height="22" rx="4" fill="#f85149" fill-opacity="0.88"/>
+<text class="val" x="770.3" y="160.28571428571428">2.465</text>
+<text class="lbl" x="624" y="208.85714285714283" text-anchor="end">U-Net g=4 + Foveated</text>
+<rect x="632" y="193.9" width="77.1" height="22" rx="4" fill="#d29922" fill-opacity="0.88"/>
+<line x1="709.1" y1="204.9" x2="825.5" y2="204.9" stroke="#f85149" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="825.5" cy="204.9" r="4" fill="#0d1117" stroke="#f85149" stroke-width="1.8"/>
+<text class="val" x="831.5" y="208.85714285714283" style="fill:#3fb950">2.280</text>
+<text class="lbl" x="624" y="257.42857142857144" text-anchor="end">Flat Dense Wide (768)</text>
+<rect x="632" y="242.4" width="74.7" height="22" rx="4" fill="#f0883e" fill-opacity="0.88"/>
+<text class="val" x="712.7" y="257.42857142857144">2.271</text>
+<text class="lbl" x="624" y="306.0" text-anchor="end">U-Net Skinny + TexEngram</text>
+<rect x="632" y="291.0" width="60.3" height="22" rx="4" fill="#388bfd" fill-opacity="0.88"/>
+<text class="val" x="698.3" y="306.0">2.223</text>
+<text class="lbl" x="624" y="354.57142857142856" text-anchor="end">U-Net + Engram + Fov</text>
+<rect x="632" y="339.6" width="42.7" height="22" rx="4" fill="#2f81f7" fill-opacity="0.88"/>
+<line x1="674.7" y1="350.6" x2="716.2" y2="350.6" stroke="#f85149" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="716.2" cy="350.6" r="4" fill="#0d1117" stroke="#f85149" stroke-width="1.8"/>
+<text class="val" x="722.2" y="354.57142857142856" style="fill:#3fb950">2.164</text>
+<text class="lbl" x="624" y="403.1428571428571" text-anchor="end">Flat + TexEngram (T#1)</text>
+<rect x="632" y="388.1" width="45.8" height="22" rx="4" fill="#3fb950" fill-opacity="0.88"/>
+<text class="val" x="683.8" y="403.1428571428571">2.174</text>
+<text class="lbl" x="624" y="451.7142857142857" text-anchor="end">Flat + Engram + Fov</text>
+<rect x="632" y="436.7" width="28.0" height="22" rx="4" fill="#2ea043" fill-opacity="0.88"/>
+<line x1="660.0" y1="447.7" x2="686.7" y2="447.7" stroke="#f85149" stroke-width="1.8" stroke-dasharray="3,2"/>
+<circle cx="686.7" cy="447.7" r="4" fill="#0d1117" stroke="#f85149" stroke-width="1.8"/>
+<text class="val" x="692.7" y="451.7142857142857" style="fill:#3fb950">2.114</text>
+<rect x="486" y="512" width="402" height="20" rx="4" fill="#2ea043" fill-opacity="0.16" stroke="#3fb950" stroke-opacity="0.45"/>
+<text class="note" x="494" y="526">Foveated zoom wins Entity Recall: Flat+Eng+Fov 2.114 · UNet+Eng+Fov 2.164</text>
+<rect class="card" x="920" y="68" width="420" height="472"/>
+<text class="ptitle" x="936" y="92">C. Long-Context Scaling (RTX 4070 Ti SUPER)</text>
+<text class="sub" x="936" y="109">bs=32 BF16 (pre-hashed) — U-Net g=4 wins T≥1024, Fov wins 5×T</text>
+<line class="grid" x1="972" y1="354.0" x2="1320" y2="354.0"/>
+<text class="ax" x="966" y="358.0" text-anchor="end">0ms</text>
+<line class="grid" x1="972" y1="310.4" x2="1320" y2="310.4"/>
+<text class="ax" x="966" y="314.4" text-anchor="end">3ms</text>
+<line class="grid" x1="972" y1="266.8" x2="1320" y2="266.8"/>
+<text class="ax" x="966" y="270.8" text-anchor="end">6ms</text>
+<line class="grid" x1="972" y1="223.2" x2="1320" y2="223.2"/>
+<text class="ax" x="966" y="227.2" text-anchor="end">9ms</text>
+<line class="grid" x1="972" y1="179.6" x2="1320" y2="179.6"/>
+<text class="ax" x="966" y="183.6" text-anchor="end">12ms</text>
+<line class="grid" x1="972" y1="136.0" x2="1320" y2="136.0"/>
+<text class="ax" x="966" y="140.0" text-anchor="end">15ms</text>
+<line class="grid" x1="972.0" y1="136" x2="972.0" y2="354"/>
+<text class="ax" x="972.0" y="369" text-anchor="middle">T=256</text>
+<line class="grid" x1="1088.0" y1="136" x2="1088.0" y2="354"/>
+<text class="ax" x="1088.0" y="369" text-anchor="middle">T=512</text>
+<line class="grid" x1="1204.0" y1="136" x2="1204.0" y2="354"/>
+<text class="ax" x="1204.0" y="369" text-anchor="middle">T=1024</text>
+<line class="grid" x1="1320.0" y1="136" x2="1320.0" y2="354"/>
+<text class="ax" x="1320.0" y="369" text-anchor="middle">T=2048</text>
+<path d="M972.0,330.4 L1088.0,315.8 L1204.0,272.1 L1320.0,161.0" stroke="#3fb950" stroke-width="2.4" fill="none" stroke-dasharray="4,3"/>
+<circle cx="972.0" cy="330.4" r="3.8" fill="#3fb950" stroke="#0d1117" stroke-width="1"/>
+<circle cx="1088.0" cy="315.8" r="3.8" fill="#3fb950" stroke="#0d1117" stroke-width="1"/>
+<circle cx="1204.0" cy="272.1" r="3.8" fill="#3fb950" stroke="#0d1117" stroke-width="1"/>
+<circle cx="1320.0" cy="161.0" r="3.8" fill="#3fb950" stroke="#0d1117" stroke-width="1"/>
+<path d="M972.0,336.5 L1088.0,319.7 L1204.0,283.0 L1320.0,172.0" stroke="#f0883e" stroke-width="2.4" fill="none"/>
+<circle cx="972.0" cy="336.5" r="3.8" fill="#f0883e" stroke="#0d1117" stroke-width="1"/>
+<circle cx="1088.0" cy="319.7" r="3.8" fill="#f0883e" stroke="#0d1117" stroke-width="1"/>
+<circle cx="1204.0" cy="283.0" r="3.8" fill="#f0883e" stroke="#0d1117" stroke-width="1"/>
+<circle cx="1320.0" cy="172.0" r="3.8" fill="#f0883e" stroke="#0d1117" stroke-width="1"/>
+<path d="M972.0,323.8 L1088.0,317.1 L1204.0,289.8 L1320.0,201.9" stroke="#388bfd" stroke-width="2.4" fill="none"/>
+<circle cx="972.0" cy="323.8" r="3.8" fill="#388bfd" stroke="#0d1117" stroke-width="1"/>
+<circle cx="1088.0" cy="317.1" r="3.8" fill="#388bfd" stroke="#0d1117" stroke-width="1"/>
+<circle cx="1204.0" cy="289.8" r="3.8" fill="#388bfd" stroke="#0d1117" stroke-width="1"/>
+<circle cx="1320.0" cy="201.9" r="3.8" fill="#388bfd" stroke="#0d1117" stroke-width="1"/>
+<text class="val" x="1314.0" y="217.9" text-anchor="end" style="fill:#388bfd">10.47ms (1.20× vs Wide, 1.27× vs FlatEng)</text>
+<circle cx="940" cy="382" r="4" fill="#f0883e"/>
+<text class="ax" x="948" y="386" style="fill:#e6edf3">Flat Wide</text>
+<circle cx="1035" cy="382" r="4" fill="#3fb950"/>
+<text class="ax" x="1043" y="386" style="fill:#e6edf3">Flat Engram</text>
+<circle cx="1148" cy="382" r="4" fill="#388bfd"/>
+<text class="ax" x="1156" y="386" style="fill:#e6edf3">U-Net Skinny+Eng</text>
+<rect x="936" y="402" width="388" height="122" rx="6" fill="#0d1117" stroke="#30363d"/>
+<text class="lbl" x="946" y="422" style="fill:#58a6ff">Same 5× Context Horizon: Foveated Zoom vs Full Flat Attention</text>
+<text class="ax" x="946" y="446" style="fill:#e6edf3">1,280B ctx (5×256B)  —  <tspan style="fill:#3fb950;font-weight:700">2.22× faster!</tspan></text>
+<rect x="946" y="451" width="109.8" height="9" rx="2" fill="#f0883e" fill-opacity="0.85"/>
+<text class="ax" x="1061.8" y="459">Flat 6.71ms</text>
+<rect x="946" y="463" width="49.5" height="9" rx="2" fill="#2f81f7" fill-opacity="0.95"/>
+<text class="ax" x="1001.5" y="471" style="fill:#79c0ff">U-Net+Fov 3.03ms</text>
+<text class="ax" x="946" y="490" style="fill:#e6edf3">2,560B ctx (5×512B)  —  <tspan style="fill:#3fb950;font-weight:700">3.52× faster!</tspan></text>
+<rect x="946" y="495" width="264.6" height="9" rx="2" fill="#f0883e" fill-opacity="0.85"/>
+<text class="ax" x="1216.6" y="503">Flat 16.17ms</text>
+<rect x="946" y="507" width="75.1" height="9" rx="2" fill="#2f81f7" fill-opacity="0.95"/>
+<text class="ax" x="1027.1" y="515" style="fill:#79c0ff">U-Net+Fov 4.59ms</text>
+</svg>
