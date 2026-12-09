@@ -130,3 +130,12 @@ python benchmarks/plot_trick5_report.py
 ```
 
 *(Note: Text and MNIST experiments expect local copies of `tinystories_valid.txt`, `tinyshakespeare.txt`, and `mnist/` — update `DATA_PATH` at the top of those scripts if running on another machine.)*
+
+---
+
+## Follow-Up Roadmaps (Independent Next Sessions)
+
+1. **[Roadmap 1 — `Retrofit-TexEngram`](roadmaps/roadmap-1-retrofit-texengram.md):** Prune 50–60% of early/middle SwiGLU FFN width in a pretrained LLM (`SmolLM2-360M` / `Qwen2.5-0.5B`), retrofit subword n-gram `TexEngram` UNORM16 tables + one late-layer `FoveatedTileMemory` block, KL-distill from the unpruned teacher, and benchmark a fused intra-SM SwiGLU `HMMA || TEX` CUDA kernel.
+2. **[Roadmap 2 — `Neural-to-Shader Baking`](roadmaps/roadmap-2-neural-to-shader-baking.md):** Pack pretrained vision LUTs (`DnLUT` / `SPF-LUT`) into hardware `tex3D` / OpenGL 4.6 `sampler3D` shaders for real-time 1080p/4K denoising & 4× SR, and build a C++ async edge-flipping teacher-supervised `DiffMesh` baker + live WebGPU viewer.
+3. **[Roadmap 3 — `Foveated-Glimpse ViT`](roadmaps/roadmap-3-foveated-glimpse-vit.md):** Scale `TexInputGlimpse` into a 2-pass Vision/Document Transformer using hardware `tex2DLod` trilinear mipmaps to match `512²` uniform ViTs with `≤ 25%` of the tokens.
+
